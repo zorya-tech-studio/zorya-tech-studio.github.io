@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('tileCalculator.name') }} — {{ t('tileCalculator.subtitle') }}</p>
-    <p class="updated-date">{{ t('tileCalculator.privacy.updated') }}: 2026-11-01</p>
+    <p class="updated-date">{{ t('tileCalculator.privacy.updated') }}: 2026-11-28</p>
     <p class="intro-text">{{ t('tileCalculator.privacy.intro') }}</p>
 
     <div class="policy-section">
@@ -68,6 +68,10 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
       </ul>
       <p class="section-text">{{ t('tileCalculator.privacy.ads_consent') }}</p>
       <p class="section-text">{{ t('tileCalculator.privacy.ads_reset_id') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('tileCalculator.privacy.purchase_title') }}</h2>
+      <p class="section-text">{{ t('tileCalculator.privacy.purchase_text') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('tileCalculator.privacy.permissions_title') }}</h2>

@@ -435,6 +435,11 @@ export const APP_TERMS_EXTRAS = {
       list: [],
     },
     {
+      title: 'tileCalculator.terms.purchase_title',
+      paras: ['tileCalculator.terms.purchase_text'],
+      list: [],
+    },
+    {
       title: 'tileCalculator.terms.data_title',
       paras: ['tileCalculator.terms.data_text'],
       list: [],
