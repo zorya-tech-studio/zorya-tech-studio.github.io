@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('kalimbaTuner.name') }} — {{ t('kalimbaTuner.subtitle') }}</p>
-    <p class="updated-date">{{ t('kalimbaTuner.privacy.updated') }}: 2026-10-28</p>
+    <p class="updated-date">{{ t('kalimbaTuner.privacy.updated') }}: 2026-12-01</p>
     <p class="intro-text">{{ t('kalimbaTuner.privacy.intro') }}</p>
 
     <div class="policy-section">
@@ -65,6 +65,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
         <li>{{ t('kalimbaTuner.privacy.s5_l1') }}</li>
         <li>{{ t('kalimbaTuner.privacy.s5_l2') }}</li>
         <li>{{ t('kalimbaTuner.privacy.s5_l3') }}</li>
+        <li>{{ t('kalimbaTuner.privacy.s5_l4') }}</li>
       </ul>
       <p class="section-text">{{ t('kalimbaTuner.privacy.s5_p2') }}</p>
     </div>
