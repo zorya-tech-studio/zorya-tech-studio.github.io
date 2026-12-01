@@ -3019,6 +3019,8 @@
       "ads_text": "The app is free and financed by ads served by Google AdMob. To show them, Google may process your device’s advertising ID and technical data about the device and the ad interaction. Google acts as an independent controller of that data.",
       "ads_google_policy": "Google’s policy: https://policies.google.com/privacy",
       "ads_google_partners": "How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites",
+      "ads_unity": "AdMob may select ads from its mediation partner Unity Ads (Unity Technologies), which receives the same kinds of data to serve and measure ads and is covered by the same consent choice.",
+      "ads_unity_policy": "Unity’s privacy policy: https://unity.com/legal/game-player-and-app-user-privacy-policy",
       "ads_consent": "Where required (including the European Economic Area, the United Kingdom and Switzerland), the app asks for your consent before ads are personalised, using Google’s certified consent management platform (UMP). You can change that decision at any time in Settings → Privacy options.",
       "ads_reset_id": "You can also reset or delete your advertising ID in your Android system settings, which limits ad personalisation across all apps.",
       "ads_rewarded": "Watching rewarded videos is always optional. The base tracks and the function reference are never locked behind ads.",
