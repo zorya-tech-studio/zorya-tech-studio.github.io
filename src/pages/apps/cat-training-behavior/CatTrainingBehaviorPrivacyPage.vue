@@ -31,7 +31,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('catTraining.name') }} — {{ t('catTraining.subtitle') }}</p>
-    <p class="updated-date">{{ t('catTraining.privacy.updated') }}: 2026-06-25</p>
+    <p class="updated-date">{{ t('catTraining.privacy.updated') }}: 2026-12-01</p>
 
     <p class="intro-text">{{ t('catTraining.privacy.intro') }}</p>
 
@@ -53,6 +53,22 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     <div class="policy-section">
       <h2 class="section-heading">{{ t('catTraining.privacy.third_title') }}</h2>
       <p class="section-text">{{ t('catTraining.privacy.third_text') }}</p>
+      <p class="section-text">{{ t('catTraining.privacy.third_unity') }}</p>
+      <ul class="third-party-list">
+        <li>
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener"
+            >Google AdMob</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://unity.com/legal/game-player-and-app-user-privacy-policy"
+            target="_blank"
+            rel="noopener"
+            >Unity Ads</a
+          >
+        </li>
+      </ul>
     </div>
 
     <div class="policy-section">
