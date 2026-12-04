@@ -8,6 +8,18 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'cdl-permit-test': [
+    {
+      list: [
+        'cdlPermitTest.terms.b1',
+        'cdlPermitTest.terms.b2',
+        'cdlPermitTest.terms.b3',
+        'cdlPermitTest.terms.b4',
+        'cdlPermitTest.terms.b5',
+        'cdlPermitTest.terms.b6',
+      ],
+    },
+  ],
   briscola: [
     {
       list: [

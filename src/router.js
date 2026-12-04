@@ -48,6 +48,12 @@ const routes = [
   },
   // App-specific routes
   {
+    path: '/:locale/cdl-permit-test/privacy-policy',
+    name: 'cdl-permit-test-privacy',
+    component: () => import('./pages/apps/cdl-permit-test/CdlPermitTestPrivacyPage.vue'),
+    meta: { titleKey: 'cdlPermitTest.privacy.title', app: 'cdl-permit-test' },
+  },
+  {
     path: '/:locale/briscola/privacy-policy',
     name: 'briscola-privacy',
     component: () => import('./pages/apps/briscola/BriscolaPrivacyPage.vue'),
@@ -737,6 +743,14 @@ const routes = [
   {
     path: '/trumpet-fingering/privacy',
     redirect: () => `/${i18n.global.locale.value}/trumpet-fingering/privacy-policy`,
+  },
+  {
+    path: '/cdl-permit-test/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/cdl-permit-test/privacy-policy`,
+  },
+  {
+    path: '/cdl-permit-test/privacy',
+    redirect: () => `/${i18n.global.locale.value}/cdl-permit-test/privacy-policy`,
   },
   {
     path: '/briscola/privacy-policy',

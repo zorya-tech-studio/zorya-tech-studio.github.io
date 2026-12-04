@@ -5427,5 +5427,51 @@
       "b4": "Ads. The app is supported by ads (Google AdMob). A rewarded ad is optional and announced before it starts: it gives ad-free time or an extra such as hints, undos, a deck or table style for 7 days or a replay of a deal; the reward has no cash value and every game mode is free.",
       "b5": "Your data. The game in progress, statistics and achievements are stored only on your device. Uninstalling the app or clearing its data removes them. To the extent permitted by law, we are not liable for lost progress."
     }
+  },
+  "cdlPermitTest": {
+    "name": "CDL Permit Test Prep",
+    "subtitle": "Offline study app for the US CDL knowledge tests: 8 tests, nearly 1,200 original practice questions, a study plan to your test date and mock exams in the real format",
+    "desc_short": "Study for the CDL permit tests offline: nearly 1,200 original questions with explanations, spaced repetition, mock exams and a readiness score.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the CDL Permit Test Prep app for Android (package com.zoryatechstudio.cdlpermittest), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The app works offline and we do not use any analytics or crash reporting service.",
+      "summary_b2": "Your progress, study plan, test date, goal and answers are stored only on your device. We never receive them.",
+      "summary_b3": "The app shows ads through Google AdMob. Consent is collected with Google's User Messaging Platform (UMP) where required. Rewarded videos are optional and every test, question and explanation is free.",
+      "summary_b4": "Questions are read aloud by your device's own text-to-speech engine. Nothing is recorded.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your settings (language, theme, text size, reminders), your study plan, test date, goal, answers, review schedule, mock exam results and readiness score are kept in the app's local storage on your device. We never receive them.",
+      "storage_p2": "Uninstalling the app or clearing its data deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "backup_title": "Export and import of progress",
+      "backup_p1": "Only when you ask for it, the app can export your progress as a JSON file through the Android share sheet, or import such a file you pick with the system file picker. You choose where the file goes; we never receive it.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may collect device identifiers (such as the advertising ID), approximate location derived from the IP address, and information about ad interactions. Ads are never shown on a question, during a mock exam or between questions.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom, Switzerland and where US state privacy laws require it, the app asks for your choice through Google's User Messaging Platform (UMP). You can change your choice at any time in Settings. Without consent, only non-personalised ads are shown. Watching a rewarded ad is always optional and is announced before it starts: it gives ad-free time or an extra such as hints. There are no in-app purchases.",
+      "tts_title": "Text to speech",
+      "tts_p1": "The app can read questions and glossary terms aloud using the text-to-speech engine installed on your device. It reads only the app's own text. The app does not use the microphone and records nothing.",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The app uses the internet permission (for ads and the consent form), the advertising ID permission and the notifications permission (study reminders and test-date reminders scheduled on your device; you can turn them off in Settings). It does not request location, contacts, camera, microphone or access to your files.",
+      "feedback_title": "Feedback by email",
+      "feedback_p1": "If you write to us from Settings, your mail app opens a message to us. It contains the technical lines app version, Android version and app language, which you can read and delete before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is made for people preparing for a commercial driver's licence, is rated 13+, is not directed at children under 13 and does not knowingly collect their personal data.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app's data handling changes and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app is a free offline study tool for the US CDL knowledge (permit) tests: practice questions with explanations, a study plan, mock exams, a readiness score, pre-trip checklists, a glossary and state notes. It needs no account.",
+      "b2": "Educational tool only. It is not the official test and its questions are original practice items, not the questions of any state test. The app is not affiliated with any government agency, DMV or FMCSA.",
+      "b3": "Always study the current CDL manual of your state. Rules and manuals change, and some content may be out of date; your state manual and the regulations prevail over the app.",
+      "b4": "No guarantee of passing. The readiness score is an estimate based on your answers, not a prediction of your result. To the extent permitted by law, we are not liable for test results or decisions made based on the app.",
+      "b5": "Ads. The app is supported by ads (Google AdMob). A rewarded ad is optional and announced before it starts: it gives ad-free time or an extra such as hints; the reward has no cash value and every test and question is free.",
+      "b6": "Your data. Your progress is stored only on your device; you can export it as a file. Uninstalling the app or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress."
+    }
   }
 }

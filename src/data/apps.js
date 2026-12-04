@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'cdl-permit-test',
+    nameKey: 'cdlPermitTest.name',
+    subtitleKey: 'cdlPermitTest.subtitle',
+    descKey: 'cdlPermitTest.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'CDL', 'Test Prep', 'Offline'],
+    icon: '/apps/cdl-permit-test/icon.png',
+    privacyRoute: (locale) => `/${locale}/cdl-permit-test/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/cdl-permit-test/terms-of-use`,
+  },
+  {
     slug: 'briscola',
     nameKey: 'briscola.name',
     subtitleKey: 'briscola.subtitle',

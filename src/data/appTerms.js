@@ -83,7 +83,7 @@ const PROFILES = {
     'human-tetris',
     'vocal-range-test',
   ],
-  vehicle: ['truck-fault-codes', 'auto-obd2', 'tire-size-calculator'],
+  vehicle: ['cdl-permit-test', 'truck-fault-codes', 'auto-obd2', 'tire-size-calculator'],
   safety: ['survival-guide'],
   animals: ['chicken-egg-tracker'],
   religious: ['biblia-almeida', 'biblia-reina-valera'],
