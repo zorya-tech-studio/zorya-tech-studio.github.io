@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'ged-practice-test',
+    nameKey: 'gedPracticeTest.name',
+    subtitleKey: 'gedPracticeTest.subtitle',
+    descKey: 'gedPracticeTest.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'GED', 'Test Prep', 'Offline'],
+    icon: '/apps/ged-practice-test/icon.png',
+    privacyRoute: (locale) => `/${locale}/ged-practice-test/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/ged-practice-test/terms-of-use`,
+  },
+  {
     slug: 'ham-radio-exam',
     nameKey: 'hamRadioExam.name',
     subtitleKey: 'hamRadioExam.subtitle',

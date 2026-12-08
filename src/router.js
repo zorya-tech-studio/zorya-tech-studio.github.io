@@ -48,6 +48,12 @@ const routes = [
   },
   // App-specific routes
   {
+    path: '/:locale/ged-practice-test/privacy-policy',
+    name: 'ged-practice-test-privacy',
+    component: () => import('./pages/apps/ged-practice-test/GedPracticeTestPrivacyPage.vue'),
+    meta: { titleKey: 'gedPracticeTest.privacy.title', app: 'ged-practice-test' },
+  },
+  {
     path: '/:locale/ham-radio-exam/privacy-policy',
     name: 'ham-radio-exam-privacy',
     component: () => import('./pages/apps/ham-radio-exam/HamRadioExamPrivacyPage.vue'),
@@ -749,6 +755,14 @@ const routes = [
   {
     path: '/trumpet-fingering/privacy',
     redirect: () => `/${i18n.global.locale.value}/trumpet-fingering/privacy-policy`,
+  },
+  {
+    path: '/ged-practice-test/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/ged-practice-test/privacy-policy`,
+  },
+  {
+    path: '/ged-practice-test/privacy',
+    redirect: () => `/${i18n.global.locale.value}/ged-practice-test/privacy-policy`,
   },
   {
     path: '/ham-radio-exam/privacy-policy',

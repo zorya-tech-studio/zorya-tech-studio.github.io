@@ -8,6 +8,19 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'ged-practice-test': [
+    {
+      list: [
+        'gedPracticeTest.terms.b1',
+        'gedPracticeTest.terms.b2',
+        'gedPracticeTest.terms.b3',
+        'gedPracticeTest.terms.b4',
+        'gedPracticeTest.terms.b5',
+        'gedPracticeTest.terms.b6',
+        'gedPracticeTest.terms.b7',
+      ],
+    },
+  ],
   'ham-radio-exam': [
     {
       list: [

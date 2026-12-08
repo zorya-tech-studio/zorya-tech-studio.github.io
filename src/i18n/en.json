@@ -5518,5 +5518,54 @@
       "b6": "Ads. The app is supported by ads (Google AdMob). A rewarded video is optional and announced before it starts; rewards have no monetary value and cannot be transferred. There are no in-app purchases.",
       "b7": "Your data. Your progress is stored only on your device; you can export it as a file. Uninstalling the app or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress."
     }
+  },
+  "gedPracticeTest": {
+    "name": "GED Practice Test - Offline",
+    "subtitle": "Offline study app for the four GED® subjects (Math, Reasoning Through Language Arts, Science, Social Studies): a daily study plan, lessons, practice questions with explanations and full practice tests",
+    "desc_short": "GED® prep offline: lessons, original practice questions with step-by-step explanations, essay practice, practice tests, a study plan and an estimated score. Not affiliated with GED Testing Service or ACE.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the GED Practice Test - Offline app for Android (package com.zoryatechstudio.gedpracticetest), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy. The app is not affiliated with, endorsed or approved by GED Testing Service or the American Council on Education (ACE).",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The app works offline and uses no analytics service (Firebase Analytics is turned off).",
+      "summary_b2": "Your subjects, test dates, study plan, answers, essays, review schedule and practice test results are stored only on your device. We never receive them.",
+      "summary_b3": "The app shows ads through Google AdMob. Consent is collected with Google's User Messaging Platform (UMP) where required. Rewarded videos are optional, and every lesson, question, explanation, the study plan and practice tests A and B are free.",
+      "summary_b4": "If the app crashes, Firebase Crashlytics receives a technical crash report. It never contains your answers, essays, test dates or other study content.",
+      "summary_b5": "Reminders are scheduled on your device by Android; no notification data leaves the device.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your subjects, test dates, study minutes per day, study days, answers, essays you type, review schedule, practice test results, estimated scores, flagged questions, settings and reminder preferences are kept in the app's private storage on your device. We cannot see them.",
+      "storage_p2": "Uninstalling the app, clearing its data or resetting a subject in Settings deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "backup_title": "Export and import of progress",
+      "backup_p1": "Only when you ask for it, the app exports your progress as a JSON file through the Android share sheet, or imports such a file you pick with the system file picker. You choose where the file goes; the app uploads it nowhere.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob (banner, interstitial, rewarded and app open ads). To serve, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect the advertising ID and other device identifiers, approximate location derived from the IP address, ad interactions (impressions, clicks), device and app information and SDK diagnostics. Ads are never shown inside lessons, questions, study sessions, practice tests or the essay workspace. The app uses no other ad network and no mediation.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom, Switzerland and other regions where required, the app shows Google's consent form (User Messaging Platform) before ads are requested. You can change your choice at any time in Settings, Privacy options. Without consent, only non-personalised or limited ads are shown. You can reset or delete your advertising ID in Android settings. Rewarded videos are always optional and start only after you confirm a dialog saying it is an advertisement. There are no in-app purchases.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "If the app crashes, Firebase Crashlytics (Google) receives a technical crash report: the error and stack trace, device model, Android version, app version and a random installation identifier. Crash reports contain no name, email, account, answers, essays, test dates or other study content, are used only to fix bugs and are kept by Google for 90 days. Firebase Analytics is turned off. Learn more:",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The app uses the internet permission (for ads, the consent form and crash reports), the advertising ID permission and the notifications permission (study reminders and test-date reminders scheduled on your device; you can turn them off in Settings). It does not request location, contacts, camera, microphone or access to your files.",
+      "feedback_title": "Feedback by email",
+      "feedback_p1": "If you write to us from Settings, your mail app opens a message to us. It contains technical lines such as the app version, which you can read and delete before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is rated 13+, is not directed at children under 13 and does not knowingly collect their personal data.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app changes how it handles data and change the date above.",
+      "trademark_p1": "GED® is a registered trademark of the American Council on Education and may not be used without permission. The GED® and GED Testing Service® brands are administered by GED Testing Service LLC under license.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app is a free, independent offline study tool for the four GED® subjects (Mathematical Reasoning, Reasoning Through Language Arts with essay practice, Science, Social Studies): lessons, original practice questions with explanations, practice tests, a study plan, an estimated score and reference material. It needs no account.",
+      "b2": "Not affiliated with GED Testing Service or ACE. The app is not affiliated with, endorsed or approved by GED Testing Service LLC or the American Council on Education (ACE). It does not administer tests, issue scores or award credentials. GED® is a registered trademark of the American Council on Education and may not be used without permission. The GED® and GED Testing Service® brands are administered by GED Testing Service LLC under license.",
+      "b3": "Always check test rules, registration, scheduling and passing requirements with GED Testing Service and your state; they prevail over the app.",
+      "b4": "Estimated scores only, no guarantee of passing. Scores, readiness and progress shown in the app are estimates based on your answers in the app, not GED® scores and not a promise of your result. To the extent permitted by law, we are not liable for test results or decisions made based on the app.",
+      "b5": "Content. All questions, passages we wrote, explanations, lessons, essay prompts and model responses, the study plan and the app design are our original work and may be used for personal study only. Public domain passages are marked with their source. Report errors through Settings or by email.",
+      "b6": "Ads. The app is supported by ads (Google AdMob). A rewarded video is optional and announced before it starts; rewards (such as extra practice tests, hints or themes) have no monetary value and cannot be transferred. There are no in-app purchases.",
+      "b7": "Your data. Your progress and essays are stored only on your device; you can export them as a file. Uninstalling the app or clearing its data removes them. To the extent permitted by law, we are not liable for lost progress."
+    }
   }
 }
