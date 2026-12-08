@@ -48,6 +48,12 @@ const routes = [
   },
   // App-specific routes
   {
+    path: '/:locale/ham-radio-exam/privacy-policy',
+    name: 'ham-radio-exam-privacy',
+    component: () => import('./pages/apps/ham-radio-exam/HamRadioExamPrivacyPage.vue'),
+    meta: { titleKey: 'hamRadioExam.privacy.title', app: 'ham-radio-exam' },
+  },
+  {
     path: '/:locale/cdl-permit-test/privacy-policy',
     name: 'cdl-permit-test-privacy',
     component: () => import('./pages/apps/cdl-permit-test/CdlPermitTestPrivacyPage.vue'),
@@ -743,6 +749,14 @@ const routes = [
   {
     path: '/trumpet-fingering/privacy',
     redirect: () => `/${i18n.global.locale.value}/trumpet-fingering/privacy-policy`,
+  },
+  {
+    path: '/ham-radio-exam/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/ham-radio-exam/privacy-policy`,
+  },
+  {
+    path: '/ham-radio-exam/privacy',
+    redirect: () => `/${i18n.global.locale.value}/ham-radio-exam/privacy-policy`,
   },
   {
     path: '/cdl-permit-test/privacy-policy',

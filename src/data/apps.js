@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'ham-radio-exam',
+    nameKey: 'hamRadioExam.name',
+    subtitleKey: 'hamRadioExam.subtitle',
+    descKey: 'hamRadioExam.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'Ham Radio', 'Test Prep', 'Offline'],
+    icon: '/apps/ham-radio-exam/icon.png',
+    privacyRoute: (locale) => `/${locale}/ham-radio-exam/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/ham-radio-exam/terms-of-use`,
+  },
+  {
     slug: 'cdl-permit-test',
     nameKey: 'cdlPermitTest.name',
     subtitleKey: 'cdlPermitTest.subtitle',

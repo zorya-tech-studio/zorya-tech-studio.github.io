@@ -8,6 +8,19 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'ham-radio-exam': [
+    {
+      list: [
+        'hamRadioExam.terms.b1',
+        'hamRadioExam.terms.b2',
+        'hamRadioExam.terms.b3',
+        'hamRadioExam.terms.b4',
+        'hamRadioExam.terms.b5',
+        'hamRadioExam.terms.b6',
+        'hamRadioExam.terms.b7',
+      ],
+    },
+  ],
   'cdl-permit-test': [
     {
       list: [
