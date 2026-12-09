@@ -37,7 +37,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     <p class="app-label">
       {{ t('learnExcelOffline.name') }} — {{ t('learnExcelOffline.subtitle') }}
     </p>
-    <p class="updated-date">{{ t('learnExcelOffline.privacy.updated') }}: 2026-12-01</p>
+    <p class="updated-date">{{ t('learnExcelOffline.privacy.updated') }}: 2026-12-09</p>
     <p class="intro-text">{{ t('learnExcelOffline.privacy.intro') }}</p>
 
     <div class="policy-section">
@@ -67,6 +67,10 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
       <p class="section-text">{{ t('learnExcelOffline.privacy.ads_consent') }}</p>
       <p class="section-text">{{ t('learnExcelOffline.privacy.ads_reset_id') }}</p>
       <p class="section-text">{{ t('learnExcelOffline.privacy.ads_rewarded') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('learnExcelOffline.privacy.crash_title') }}</h2>
+      <p class="section-text">{{ t('learnExcelOffline.privacy.crash_text') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('learnExcelOffline.privacy.notifications_title') }}</h2>
