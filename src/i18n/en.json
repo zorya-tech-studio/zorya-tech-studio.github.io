@@ -5569,5 +5569,53 @@
       "b6": "Ads. The app is supported by ads (Google AdMob). A rewarded video is optional and announced before it starts; rewards (such as extra practice tests, hints or themes) have no monetary value and cannot be transferred. There are no in-app purchases.",
       "b7": "Your data. Your progress and essays are stored only on your device; you can export them as a file. Uninstalling the app or clearing its data removes them. To the extent permitted by law, we are not liable for lost progress."
     }
+  },
+  "medicalTerminology": {
+    "name": "Medical Terminology Flashcards",
+    "subtitle": "Offline study app for medical terminology: word parts, medical terms and abbreviations in 18 units with a day-by-day study plan, spaced repetition flashcards and quizzes",
+    "desc_short": "Learn medical terms by their word parts: prefixes, suffixes and roots, 18 body-system units, medical abbreviations, quizzes, audio and a study plan with spaced repetition. Offline, no account. For education only, not medical advice.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the Medical Terminology Flashcards app for Android (package com.zoryatechstudio.medicalterminology), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The app works offline and uses no analytics service (Firebase Analytics is turned off).",
+      "summary_b2": "Your goal, exam date, study plan, answers, review schedule, favorites and progress are stored only on your device. We never receive them.",
+      "summary_b3": "The app shows ads through Google AdMob. Consent is collected with Google's User Messaging Platform (UMP) where required. Rewarded videos are optional, and the study plan, units 1-6, the library, audio and checkpoints are free without them.",
+      "summary_b4": "If the app crashes, Firebase Crashlytics receives a technical crash report. It never contains your answers, goal, exam date or other study content.",
+      "summary_b5": "Reminders are scheduled on your device by Android; no notification data leaves the device.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your goal, exam date, study minutes per day, answers, review schedule, mistakes deck, favorites, checkpoint and practice results, readiness estimate, unlocked units and extras, settings and reminder preferences are kept in the app's private storage on your device. We cannot see them.",
+      "storage_p2": "Uninstalling the app, clearing its data or resetting progress in Settings deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "backup_title": "Export and import of progress",
+      "backup_p1": "Only when you ask for it, the app exports your progress as a JSON file through the Android share sheet, or imports such a file you pick with the system file picker. You choose where the file goes; the app uploads it nowhere.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob (banner, medium rectangle, interstitial, rewarded and app open ads). To serve, limit and measure ads and to prevent fraud, the Google Mobile Ads SDK may collect the advertising ID and other device identifiers, approximate location derived from the IP address, ad interactions (impressions, clicks), device and app information and SDK diagnostics. Ads are never shown during study sessions, quizzes, checkpoints, the exam simulator or the diagnostic. The app uses no other ad network and no mediation.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom, Switzerland and other regions where required, the app shows Google's consent form (User Messaging Platform) before ads are requested. You can change your choice at any time in Settings, Privacy options. Without consent, only non-personalised or limited ads are shown. You can reset or delete your advertising ID in Android settings. Rewarded videos are always optional and start only after you confirm a dialog saying it is an advertisement. There are no in-app purchases.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "If the app crashes, Firebase Crashlytics (Google) receives a technical crash report: the error and stack trace, device model, Android version, app version and a random installation identifier. Crash reports contain no name, email, account, answers, goal, exam date or other study content, are used only to fix bugs and are kept by Google for 90 days. Firebase Analytics is turned off. Learn more:",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The app uses the internet permission (for ads, the consent form and crash reports), the network state permission, the advertising ID permission and the notifications permission (daily plan reminders and exam-date reminders scheduled on your device; you can turn them off in Settings). It does not request location, contacts, camera, microphone or access to your files.",
+      "feedback_title": "Feedback by email",
+      "feedback_p1": "If you write to us from Settings (feedback or Report a mistake), your mail app opens a message to us. It contains technical lines such as the app version and the id of the reported item, which you can read and delete before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is rated 13+, is not directed at children under 13 and does not knowingly collect their personal data.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app changes how it handles data and change the date above.",
+      "disclaimer_p1": "For education only. The app teaches medical terminology; it is not medical advice and gives no diagnosis, treatment or dosing guidance.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app is a free, offline study tool for medical terminology: word parts (prefixes, suffixes, combining forms), medical terms and abbreviations in 18 units, a study plan with spaced repetition, quizzes, checkpoints, an exam simulator, pronunciation audio and a library. It needs no account.",
+      "b2": "Education only, not medical advice. The app teaches the language of medicine. It does not give diagnosis, treatment or dosing advice and must not be used for patient care, clinical decisions or prescriptions. Always follow your course materials, your institution's approved abbreviation lists and a qualified health professional.",
+      "b3": "Readiness is an estimate. Readiness, scores and progress shown in the app are estimates based on your answers in the app, not a course or exam result and not a promise of passing. To the extent permitted by law, we are not liable for exam results or decisions made based on the app.",
+      "b4": "Content. Explanations, examples, quizzes, the study plan and the app design are our original work and may be used for personal study only. We check content against open references, but errors are possible; report them through Report a mistake in the app or by email.",
+      "b5": "Ads. The app is supported by ads (Google AdMob). A rewarded video is optional and announced before it starts; rewards (such as unlocking units 7-18, hints, the exam simulator, bonus decks, deep stats or themes) have no monetary value and cannot be transferred. There are no in-app purchases.",
+      "b6": "Your data. Your progress is stored only on your device; you can export it as a file. Uninstalling the app or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress."
+    }
   }
 }

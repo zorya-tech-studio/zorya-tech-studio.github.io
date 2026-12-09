@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'medical-terminology',
+    nameKey: 'medicalTerminology.name',
+    subtitleKey: 'medicalTerminology.subtitle',
+    descKey: 'medicalTerminology.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'Medical Terminology', 'Flashcards', 'Offline'],
+    icon: '/apps/medical-terminology/icon.png',
+    privacyRoute: (locale) => `/${locale}/medical-terminology/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/medical-terminology/terms-of-use`,
+  },
+  {
     slug: 'ged-practice-test',
     nameKey: 'gedPracticeTest.name',
     subtitleKey: 'gedPracticeTest.subtitle',

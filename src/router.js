@@ -48,6 +48,12 @@ const routes = [
   },
   // App-specific routes
   {
+    path: '/:locale/medical-terminology/privacy-policy',
+    name: 'medical-terminology-privacy',
+    component: () => import('./pages/apps/medical-terminology/MedicalTerminologyPrivacyPage.vue'),
+    meta: { titleKey: 'medicalTerminology.privacy.title', app: 'medical-terminology' },
+  },
+  {
     path: '/:locale/ged-practice-test/privacy-policy',
     name: 'ged-practice-test-privacy',
     component: () => import('./pages/apps/ged-practice-test/GedPracticeTestPrivacyPage.vue'),
@@ -755,6 +761,14 @@ const routes = [
   {
     path: '/trumpet-fingering/privacy',
     redirect: () => `/${i18n.global.locale.value}/trumpet-fingering/privacy-policy`,
+  },
+  {
+    path: '/medical-terminology/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/medical-terminology/privacy-policy`,
+  },
+  {
+    path: '/medical-terminology/privacy',
+    redirect: () => `/${i18n.global.locale.value}/medical-terminology/privacy-policy`,
   },
   {
     path: '/ged-practice-test/privacy-policy',

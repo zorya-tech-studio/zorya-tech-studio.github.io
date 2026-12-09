@@ -8,6 +8,18 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'medical-terminology': [
+    {
+      list: [
+        'medicalTerminology.terms.b1',
+        'medicalTerminology.terms.b2',
+        'medicalTerminology.terms.b3',
+        'medicalTerminology.terms.b4',
+        'medicalTerminology.terms.b5',
+        'medicalTerminology.terms.b6',
+      ],
+    },
+  ],
   'ged-practice-test': [
     {
       list: [
