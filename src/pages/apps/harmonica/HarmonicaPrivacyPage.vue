@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('harmonica.name') }} — {{ t('harmonica.subtitle') }}</p>
-    <p class="updated-date">{{ t('harmonica.privacy.updated') }}: 2026-11-19</p>
+    <p class="updated-date">{{ t('harmonica.privacy.updated') }}: 2026-12-16</p>
     <p class="intro-text">{{ t('harmonica.privacy.intro') }}</p>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('harmonica.privacy.summary_title') }}</h2>
@@ -42,6 +42,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
         <li>{{ t('harmonica.privacy.summary_b2') }}</li>
         <li>{{ t('harmonica.privacy.summary_b3') }}</li>
         <li>{{ t('harmonica.privacy.summary_b4') }}</li>
+        <li>{{ t('harmonica.privacy.summary_b5') }}</li>
       </ul>
     </div>
     <div class="policy-section">
@@ -67,6 +68,17 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
         >
       </p>
       <p class="section-text">{{ t('harmonica.privacy.ads_p3') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('harmonica.privacy.purchases_title') }}</h2>
+      <p class="section-text">{{ t('harmonica.privacy.purchases_p1') }}</p>
+      <p class="section-text">{{ t('harmonica.privacy.purchases_p2') }}</p>
+      <p class="section-text">
+        {{ t('harmonica.privacy.purchases_p3') }}
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer"
+          >policies.google.com/privacy</a
+        >
+      </p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('harmonica.privacy.crash_title') }}</h2>
