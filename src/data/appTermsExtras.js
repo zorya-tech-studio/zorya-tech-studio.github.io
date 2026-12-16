@@ -91,6 +91,18 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  tonguedrum: [
+    {
+      list: [
+        'tonguedrum.terms.b1',
+        'tonguedrum.terms.b2',
+        'tonguedrum.terms.b3',
+        'tonguedrum.terms.b4',
+        'tonguedrum.terms.b5',
+        'tonguedrum.terms.b6',
+      ],
+    },
+  ],
   harmonica: [
     {
       list: [

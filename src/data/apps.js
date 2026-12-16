@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'tonguedrum',
+    nameKey: 'tonguedrum.name',
+    subtitleKey: 'tonguedrum.subtitle',
+    descKey: 'tonguedrum.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'tools',
+    tags: ['Android', 'Tongue Drum', 'Handpan', 'Songs', 'Music'],
+    icon: '/apps/tonguedrum/icon.png',
+    privacyRoute: (locale) => `/${locale}/tonguedrum/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/tonguedrum/terms-of-use`,
+  },
+  {
     slug: 'medical-terminology',
     nameKey: 'medicalTerminology.name',
     subtitleKey: 'medicalTerminology.subtitle',

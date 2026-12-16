@@ -48,6 +48,7 @@ const PROFILES = {
     'piano-tuner',
     'ocarina',
     'harmonica',
+    'tonguedrum',
     'harmonium',
     'chicken-egg-tracker',
     'pickleball-scorekeeper',

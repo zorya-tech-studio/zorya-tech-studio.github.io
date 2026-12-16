@@ -84,6 +84,12 @@ const routes = [
     meta: { titleKey: 'pianoTuner.privacy.title', app: 'piano-tuner' },
   },
   {
+    path: '/:locale/tonguedrum/privacy-policy',
+    name: 'tonguedrum-privacy',
+    component: () => import('./pages/apps/tonguedrum/TonguedrumPrivacyPage.vue'),
+    meta: { titleKey: 'tonguedrum.privacy.title', app: 'tonguedrum' },
+  },
+  {
     path: '/:locale/harmonica/privacy-policy',
     name: 'harmonica-privacy',
     component: () => import('./pages/apps/harmonica/HarmonicaPrivacyPage.vue'),
@@ -713,6 +719,14 @@ const routes = [
   {
     path: '/harmonium/privacy',
     redirect: () => `/${i18n.global.locale.value}/harmonium/privacy-policy`,
+  },
+  {
+    path: '/tonguedrum/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/tonguedrum/privacy-policy`,
+  },
+  {
+    path: '/tonguedrum/privacy',
+    redirect: () => `/${i18n.global.locale.value}/tonguedrum/privacy-policy`,
   },
   {
     path: '/harmonica/privacy-policy',
