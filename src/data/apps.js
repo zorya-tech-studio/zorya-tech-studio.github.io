@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'boat-lights',
+    nameKey: 'boatLights.name',
+    subtitleKey: 'boatLights.subtitle',
+    descKey: 'boatLights.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'COLREGS', 'Navigation Lights', 'IALA Buoys', 'SBF', 'Offline'],
+    icon: '/apps/boat-lights/icon.png',
+    privacyRoute: (locale) => `/${locale}/boat-lights/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/boat-lights/terms-of-use`,
+  },
+  {
     slug: 'tonguedrum',
     nameKey: 'tonguedrum.name',
     subtitleKey: 'tonguedrum.subtitle',

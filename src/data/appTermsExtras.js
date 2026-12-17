@@ -33,6 +33,19 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  'boat-lights': [
+    {
+      list: [
+        'boatLights.terms.b1',
+        'boatLights.terms.b2',
+        'boatLights.terms.b3',
+        'boatLights.terms.b4',
+        'boatLights.terms.b5',
+        'boatLights.terms.b6',
+        'boatLights.terms.b7',
+      ],
+    },
+  ],
   'ham-radio-exam': [
     {
       list: [

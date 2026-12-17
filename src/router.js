@@ -60,6 +60,12 @@ const routes = [
     meta: { titleKey: 'gedPracticeTest.privacy.title', app: 'ged-practice-test' },
   },
   {
+    path: '/:locale/boat-lights/privacy-policy',
+    name: 'boat-lights-privacy',
+    component: () => import('./pages/apps/boat-lights/BoatLightsPrivacyPage.vue'),
+    meta: { titleKey: 'boatLights.privacy.title', app: 'boat-lights' },
+  },
+  {
     path: '/:locale/ham-radio-exam/privacy-policy',
     name: 'ham-radio-exam-privacy',
     component: () => import('./pages/apps/ham-radio-exam/HamRadioExamPrivacyPage.vue'),
@@ -791,6 +797,10 @@ const routes = [
   {
     path: '/ged-practice-test/privacy',
     redirect: () => `/${i18n.global.locale.value}/ged-practice-test/privacy-policy`,
+  },
+  {
+    path: '/boat-lights/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/boat-lights/privacy-policy`,
   },
   {
     path: '/ham-radio-exam/privacy-policy',
