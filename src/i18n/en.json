@@ -5580,6 +5580,45 @@
       "b7": "Your data. Your progress is stored only on your device; you can export it as a file. Uninstalling the app or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress."
     }
   },
+  "emberSwarm": {
+    "name": "Ember Swarm",
+    "subtitle": "Offline arcade survival game for Android: a keeper with a lantern holds off swarms of night creatures, with upgrades in the Forge",
+    "desc_short": "Hold off swarms of night creatures as a keeper with a lantern and spend coal on upgrades in the Forge. Plays offline.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the Ember Swarm game for Android (package com.zoryatech.emberswarm), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in, no in-app purchases and no server of our own. The game plays offline and collects no personal data for us. It contains no analytics and no crash reporting.",
+      "summary_b2": "Your coal, upgrades, records, settings and rating-prompt counters are stored only on your device. We never receive them.",
+      "summary_b3": "The game shows only optional rewarded video ads through Google AdMob, and only when you tap an offer. There are no banners and no interstitial ads. Consent is collected with Google's User Messaging Platform (UMP) where required.",
+      "summary_b4": "The internet connection is used only for ads.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your game progress (coal, upgrades, records), settings and the counters for the rating prompt are kept in the game's local storage on your device (WebView local storage, mirrored to the app's Android preferences). We cannot see them.",
+      "storage_p2": "Uninstalling the game or clearing its data deletes this information.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The game is free and shows only optional rewarded video ads from Google AdMob. An ad is shown only when you tap an offer (rekindle the lantern once per run, or double the coal on the result screen) and confirm a dialog saying it is an advertisement. There are no banners and no interstitial ads.",
+      "ads_p2": "To deliver and measure ads and to prevent fraud, the Google Mobile Ads SDK collects the advertising ID (AD_ID permission), device and app information, approximate location derived from the IP address and ad interaction data. Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area and the United Kingdom, whether ads are personalised depends on the consent you give in Google's consent form (User Messaging Platform). You can reset or delete your advertising ID in Android settings.",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The game uses the internet permission only for ads and the consent form, and the advertising ID permission (AD_ID) for the Google Mobile Ads SDK.",
+      "rating_title": "Rating the game",
+      "rating_p1": "The game may ask you to rate it through the Google Play In-App Review API. The review is handled by Google Play; the game itself sends no data for it.",
+      "children_title": "Children",
+      "children_p1": "The game is not directed at children under 13 and does not knowingly collect their personal data.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the game's data handling changes and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The game is a free offline arcade survival game: a keeper with a lantern holds off swarms of night creatures, with upgrades in the Forge. It needs no account.",
+      "b2": "Ads. The game shows only optional rewarded video ads (Google AdMob): rekindle the lantern once per run, or double the coal on the result screen. Each one starts only after a dialog saying it is an advertisement. Rewards are in-game only, have no monetary value and cannot be transferred. There are no in-app purchases.",
+      "b3": "Content. The game, its art and its design are protected; you may play it for personal use, but you may not copy, extract or republish its content.",
+      "b4": "Your data. Your progress is stored only on your device. Uninstalling the game or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress.",
+      "b5": "Age. The game is not directed at children under 13."
+    }
+  },
   "boatLights": {
     "name": "Boat Lights: COLREGS & Buoys",
     "subtitle": "Offline study aid for COLREGS navigation lights, day shapes, sound signals and IALA buoyage, with German SBF See and Binnen practice questions",

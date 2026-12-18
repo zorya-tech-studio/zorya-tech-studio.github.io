@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'ember-swarm',
+    nameKey: 'emberSwarm.name',
+    subtitleKey: 'emberSwarm.subtitle',
+    descKey: 'emberSwarm.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'games',
+    tags: ['Android', 'Arcade', 'Survival', 'Offline'],
+    icon: '/apps/ember-swarm/icon.png',
+    privacyRoute: (locale) => `/${locale}/ember-swarm/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/ember-swarm/terms-of-use`,
+  },
+  {
     slug: 'boat-lights',
     nameKey: 'boatLights.name',
     subtitleKey: 'boatLights.subtitle',

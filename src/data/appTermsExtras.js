@@ -33,6 +33,17 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  'ember-swarm': [
+    {
+      list: [
+        'emberSwarm.terms.b1',
+        'emberSwarm.terms.b2',
+        'emberSwarm.terms.b3',
+        'emberSwarm.terms.b4',
+        'emberSwarm.terms.b5',
+      ],
+    },
+  ],
   'boat-lights': [
     {
       list: [

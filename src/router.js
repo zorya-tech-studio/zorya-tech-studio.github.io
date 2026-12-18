@@ -60,6 +60,12 @@ const routes = [
     meta: { titleKey: 'gedPracticeTest.privacy.title', app: 'ged-practice-test' },
   },
   {
+    path: '/:locale/ember-swarm/privacy-policy',
+    name: 'ember-swarm-privacy',
+    component: () => import('./pages/apps/ember-swarm/EmberSwarmPrivacyPage.vue'),
+    meta: { titleKey: 'emberSwarm.privacy.title', app: 'ember-swarm' },
+  },
+  {
     path: '/:locale/boat-lights/privacy-policy',
     name: 'boat-lights-privacy',
     component: () => import('./pages/apps/boat-lights/BoatLightsPrivacyPage.vue'),
@@ -797,6 +803,10 @@ const routes = [
   {
     path: '/ged-practice-test/privacy',
     redirect: () => `/${i18n.global.locale.value}/ged-practice-test/privacy-policy`,
+  },
+  {
+    path: '/ember-swarm/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/ember-swarm/privacy-policy`,
   },
   {
     path: '/boat-lights/privacy-policy',
