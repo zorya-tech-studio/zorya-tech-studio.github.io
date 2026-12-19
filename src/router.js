@@ -48,6 +48,12 @@ const routes = [
   },
   // App-specific routes
   {
+    path: '/:locale/part107-drone-test/privacy-policy',
+    name: 'part107-drone-test-privacy',
+    component: () => import('./pages/apps/part107-drone-test/Part107DronePrivacyPage.vue'),
+    meta: { titleKey: 'part107Drone.privacy.title', app: 'part107-drone-test' },
+  },
+  {
     path: '/:locale/medical-terminology/privacy-policy',
     name: 'medical-terminology-privacy',
     component: () => import('./pages/apps/medical-terminology/MedicalTerminologyPrivacyPage.vue'),
@@ -811,6 +817,14 @@ const routes = [
   {
     path: '/boat-lights/privacy-policy',
     redirect: () => `/${i18n.global.locale.value}/boat-lights/privacy-policy`,
+  },
+  {
+    path: '/part107-drone-test/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/part107-drone-test/privacy-policy`,
+  },
+  {
+    path: '/part107-drone-test/privacy',
+    redirect: () => `/${i18n.global.locale.value}/part107-drone-test/privacy-policy`,
   },
   {
     path: '/ham-radio-exam/privacy-policy',

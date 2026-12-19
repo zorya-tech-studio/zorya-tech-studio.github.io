@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'part107-drone-test',
+    nameKey: 'part107Drone.name',
+    subtitleKey: 'part107Drone.subtitle',
+    descKey: 'part107Drone.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'Drone', 'Test Prep', 'Offline'],
+    icon: '/apps/part107-drone-test/icon.png',
+    privacyRoute: (locale) => `/${locale}/part107-drone-test/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/part107-drone-test/terms-of-use`,
+  },
+  {
     slug: 'ember-swarm',
     nameKey: 'emberSwarm.name',
     subtitleKey: 'emberSwarm.subtitle',

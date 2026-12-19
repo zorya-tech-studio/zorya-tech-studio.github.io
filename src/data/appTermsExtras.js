@@ -8,6 +8,19 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'part107-drone-test': [
+    {
+      list: [
+        'part107Drone.terms.b1',
+        'part107Drone.terms.b2',
+        'part107Drone.terms.b3',
+        'part107Drone.terms.b4',
+        'part107Drone.terms.b5',
+        'part107Drone.terms.b6',
+        'part107Drone.terms.b7',
+      ],
+    },
+  ],
   'medical-terminology': [
     {
       list: [
