@@ -1729,7 +1729,7 @@
     "collect_firebase_title": "Firebase Analytics (Google)",
     "collect_firebase_text": "Collects anonymous usage data such as app opens, screen views, session duration, device model, OS version, country, and language. This data is used to understand how users interact with our apps and to improve functionality. No personally identifiable information is collected.",
     "collect_crashlytics_title": "Firebase Crashlytics (Google)",
-    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep and FPV Drone Builder, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
+    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder and Irish Dance Music & Steps 3D, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
     "collect_admob_title": "Google AdMob",
     "collect_admob_text": "Displays ads within our apps. AdMob may collect device identifiers, IP address, and usage data to serve personalized or non-personalized ads. You can opt out of personalized ads in your device settings. Where consent is required (for example in the EEA and the UK), our apps ask for it through Google’s consent message (User Messaging Platform), and you can change your choice in the app’s privacy options.",
     "use_title": "How We Use Information",
@@ -5853,6 +5853,51 @@
       "b4": "Content. Explanations, examples, quizzes, the study plan and the app design are our original work and may be used for personal study only. We check content against open references, but errors are possible; report them through Report a mistake in the app or by email.",
       "b5": "Ads. The app is supported by ads (Google AdMob). A rewarded video is optional and announced before it starts; rewards (such as unlocking units 7-18, hints, the exam simulator, bonus decks, deep stats or themes) have no monetary value and cannot be transferred. There are no in-app purchases.",
       "b6": "Your data. Your progress is stored only on your device; you can export it as a file. Uninstalling the app or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress."
+    }
+  },
+  "irishDance3d": {
+    "name": "Irish Dance Music & Steps 3D",
+    "subtitle": "Learn Irish step dance with a slow-motion 3D dancer and practice reels, jigs and hornpipes at the speed you need",
+    "desc_short": "Irish step dance at home: a 3D dancer you can slow down, turn and mirror, soft shoe and hard shoe steps, beginner dances and a practice music player with reels and jigs. Free with ads.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the Irish Dance Music & Steps 3D app for Android (package com.zoryatechstudio.irishdance3d), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The steps, dances, 3D dancer and practice music work offline.",
+      "summary_b2": "The app does not use the camera or the microphone. Practice music is generated on your device and plays only while the app is on the screen.",
+      "summary_b3": "Your settings, progress, practice history and unlocked items are stored only on your device. We never receive them.",
+      "summary_b4": "The app shows ads through Google AdMob, with consent collected through Google's User Messaging Platform (UMP) where required. Anonymous crash reports are sent through Firebase Crashlytics; Google Analytics is not used. There are no in-app purchases.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your settings (dancer, studio, language, speed, reminder time), learning progress, finished steps and dances, practice minutes and dates, saved music setups and temporary unlocks are kept in the app's local storage on your device. The app needs no storage permission.",
+      "storage_p2": "You can export a backup file of your progress in Settings and import it again; the file goes only where you choose to save or share it. Uninstalling the app or clearing its data deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob (banner, native, medium rectangle, rewarded, interstitial and app open formats). To serve and measure ads, the Google Mobile Ads SDK may collect device identifiers (such as the advertising ID), approximate location derived from the IP address, and information about ad interactions. Ads are never shown on the step player, dance player, workout player or while practice music is playing, and never on the safety screens.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's User Messaging Platform (UMP) before personalised ads are shown. You can change your choice at any time in Settings. Without consent, only non-personalised ads are shown. Watching a rewarded ad is always optional and always preceded by a notice that says it is an ad, how long it lasts and what you get: it unlocks a level, a dance or a faster music speed, or gives a short ad-free break. Posture, the beginner steps, the first dances, the practice music at beginner speeds, the safety guide and the glossary never need an ad.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "The app uses Firebase Crashlytics to receive anonymous crash reports (stack trace, device model, Android version, app version and a crash installation identifier). No account, no personal data and nothing about your practice. Google Analytics for Firebase is not used.",
+      "crash_p2": "Firebase privacy information:",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The app uses the notifications permission (POST_NOTIFICATIONS: an optional daily practice reminder scheduled on your device, which you can turn off or move in Settings), the internet permission (for ads, the consent form and crash reports) and the advertising ID permission (AD_ID, for ads). It does not request camera, microphone, location, contacts or storage permissions and runs no background service.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "feedback_title": "Feedback by email",
+      "feedback_p1": "If you write to us from Settings, your mail app opens a message to us. It may contain the app name and version, which you can delete before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is intended for teens and adults aged 13 and over and is not directed at children under 13. It does not knowingly collect their personal data.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app's data handling changes and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app teaches Irish step dance with a code-animated 3D dancer: posture, soft shoe and hard shoe steps, beginner dances, a jig workout and a practice music player with reels, jigs, slip jigs and hornpipes generated on your device. It works offline and needs no account.",
+      "b2": "Safety. Dancing is physical exercise. Warm up, dance on a suitable floor in suitable shoes, stop if you feel pain and follow the safety notes in the app. If you have a health condition or an injury, ask a doctor first. The app does not replace a dance teacher and makes no health or medical claims.",
+      "b3": "Content. The steps and dances are generic Irish step dance vocabulary and original routines; the app is not linked to any dance organisation, school, exam syllabus or show. The music is generated in the app.",
+      "b4": "Ads. The app is free and supported by ads (Google AdMob). There are no in-app purchases. A rewarded ad is optional and is always announced first: it unlocks a level, a dance or a faster music speed, or gives a short ad-free break. Ads are never shown while you dance or while practice music plays.",
+      "b5": "Your data. Your settings and progress are stored only on your device. Uninstalling the app or clearing its data removes them unless you exported a backup. To the extent permitted by law, we are not liable for lost progress.",
+      "b6": "Age. The app is intended for users aged 13 and over."
     }
   }
 }

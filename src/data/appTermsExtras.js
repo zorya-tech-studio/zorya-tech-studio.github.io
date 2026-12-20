@@ -141,6 +141,18 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  'irish-dance-3d': [
+    {
+      list: [
+        'irishDance3d.terms.b1',
+        'irishDance3d.terms.b2',
+        'irishDance3d.terms.b3',
+        'irishDance3d.terms.b4',
+        'irishDance3d.terms.b5',
+        'irishDance3d.terms.b6',
+      ],
+    },
+  ],
   tonguedrum: [
     {
       list: [

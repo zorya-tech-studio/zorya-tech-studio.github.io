@@ -108,6 +108,12 @@ const routes = [
     meta: { titleKey: 'pianoTuner.privacy.title', app: 'piano-tuner' },
   },
   {
+    path: '/:locale/irish-dance-3d/privacy-policy',
+    name: 'irish-dance-3d-privacy',
+    component: () => import('./pages/apps/irish-dance-3d/IrishDance3dPrivacyPage.vue'),
+    meta: { titleKey: 'irishDance3d.privacy.title', app: 'irish-dance-3d' },
+  },
+  {
     path: '/:locale/tonguedrum/privacy-policy',
     name: 'tonguedrum-privacy',
     component: () => import('./pages/apps/tonguedrum/TonguedrumPrivacyPage.vue'),
@@ -743,6 +749,10 @@ const routes = [
   {
     path: '/harmonium/privacy',
     redirect: () => `/${i18n.global.locale.value}/harmonium/privacy-policy`,
+  },
+  {
+    path: '/irish-dance-3d/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/irish-dance-3d/privacy-policy`,
   },
   {
     path: '/tonguedrum/privacy-policy',
