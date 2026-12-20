@@ -1729,7 +1729,7 @@
     "collect_firebase_title": "Firebase Analytics (Google)",
     "collect_firebase_text": "Collects anonymous usage data such as app opens, screen views, session duration, device model, OS version, country, and language. This data is used to understand how users interact with our apps and to improve functionality. No personally identifiable information is collected.",
     "collect_crashlytics_title": "Firebase Crashlytics (Google)",
-    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys and Part 107 Drone Test, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
+    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Drone Test and FPV Drone Builder, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
     "collect_admob_title": "Google AdMob",
     "collect_admob_text": "Displays ads within our apps. AdMob may collect device identifiers, IP address, and usage data to serve personalized or non-personalized ads. You can opt out of personalized ads in your device settings. Where consent is required (for example in the EEA and the UK), our apps ask for it through Google’s consent message (User Messaging Platform), and you can change your choice in the app’s privacy options.",
     "use_title": "How We Use Information",
@@ -5533,6 +5533,47 @@
       "b4": "No guarantee of passing. The readiness score is an estimate based on your answers, not a prediction of your result. To the extent permitted by law, we are not liable for test results or decisions made based on the app.",
       "b5": "Ads. The app is supported by ads (Google AdMob). A rewarded ad is optional and announced before it starts: it gives ad-free time or an extra such as hints; the reward has no cash value and every test and question is free.",
       "b6": "Your data. Your progress is stored only on your device; you can export it as a file. Uninstalling the app or clearing its data removes it. To the extent permitted by law, we are not liable for lost progress."
+    }
+  },
+  "fpvDroneBuilder": {
+    "name": "FPV Drone Builder",
+    "subtitle": "Offline course for beginners: build, set up and fly an FPV drone as a hobby, with calculators, a 3D drone, a wiring map, a troubleshooter, a flight log and a glossary",
+    "desc_short": "Learn FPV from zero, offline: a step-by-step course on building, setting up and flying an FPV drone for freestyle, racing and filming, plus thrust-to-weight, flight time, battery, ESC and budget calculators, a 3D drone you can take apart, a wiring map, a troubleshooter, a flight log and a glossary. In English and Ukrainian.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the FPV Drone Builder app for Android (package com.zoryatechstudio.fpvdronebuilder), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The course, calculators and tools work offline.",
+      "summary_b2": "Your course progress, settings, flight log and build budget are stored only on your device. We never receive them.",
+      "summary_b3": "No ads, no analytics and no purchases. The app does not connect to a drone and does not ask for your location.",
+      "summary_b4": "If the app crashes, Firebase Crashlytics (Google) receives an anonymous technical crash report.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your lesson progress, quiz answers and review schedule, day streak, flight log entries, build budget, language choice and other settings are kept in the app's private local storage on your device. We cannot see them.",
+      "storage_p2": "Uninstalling the app or clearing its data deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "If the app crashes, Firebase Crashlytics (Google) receives a technical crash report: the error and stack trace, device model, Android version, app version and a random installation identifier. It contains no name, email, account, progress or flight log, is used only to fix bugs, and is handled under Google's policy at https://firebase.google.com/support/privacy. Google Analytics is turned off.",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The app uses the internet permission only to send crash reports. It does not request location, Bluetooth, contacts, camera, microphone or access to your files, and it never connects to a drone, flight controller or radio.",
+      "links_title": "Links and feedback by email",
+      "links_p1": "The privacy policy and terms links open in your browser. If you write to us from Settings, your mail app opens a message to us with technical lines such as the app version, which you can read and delete before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is not directed at children under 13 and does not knowingly collect personal data of children under 13.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app changes how it handles data and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app is an offline hobby course about building, setting up and flying an FPV drone (freestyle, racing, filming and long range within the law), with calculators (thrust-to-weight, flight time, battery, ESC, build budget), a 3D drone model, a wiring map, a troubleshooter, a flight log and a glossary. It needs no account.",
+      "b2": "Independent education aid. Lessons and calculator results are general guidance and estimates, not professional advice. Always check the documentation of the manufacturer of each part; it prevails over the app.",
+      "b3": "Safety. LiPo batteries, soldering and flying carry real risks of fire, burns, injury and damage. You are responsible for following safety steps, using suitable equipment and protecting people and property around you.",
+      "b4": "Rules of the air. You are responsible for following the aviation rules where you fly, including registration, training and flight limits (in the EU: EASA, elsewhere your national aviation authority).",
+      "b5": "Not affiliated with Betaflight, ExpressLRS or any manufacturer. Product and software names belong to their owners and are used only to describe compatibility.",
+      "b6": "No ads and no purchases. The app is free and contains no ads and no in-app purchases.",
+      "b7": "Your data. Your progress, flight log and budget are stored only on your device. Uninstalling the app or clearing its data removes them. To the extent permitted by law, we are not liable for lost data or for decisions made based on the app."
     }
   },
   "part107Drone": {

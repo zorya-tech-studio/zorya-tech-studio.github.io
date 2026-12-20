@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'fpv-drone-builder',
+    nameKey: 'fpvDroneBuilder.name',
+    subtitleKey: 'fpvDroneBuilder.subtitle',
+    descKey: 'fpvDroneBuilder.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'FPV', 'Drone', 'Course', 'Offline'],
+    icon: '/apps/fpv-drone-builder/icon.png',
+    privacyRoute: (locale) => `/${locale}/fpv-drone-builder/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/fpv-drone-builder/terms-of-use`,
+  },
+  {
     slug: 'part107-drone-test',
     nameKey: 'part107Drone.name',
     subtitleKey: 'part107Drone.subtitle',

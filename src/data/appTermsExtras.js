@@ -8,6 +8,19 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'fpv-drone-builder': [
+    {
+      list: [
+        'fpvDroneBuilder.terms.b1',
+        'fpvDroneBuilder.terms.b2',
+        'fpvDroneBuilder.terms.b3',
+        'fpvDroneBuilder.terms.b4',
+        'fpvDroneBuilder.terms.b5',
+        'fpvDroneBuilder.terms.b6',
+        'fpvDroneBuilder.terms.b7',
+      ],
+    },
+  ],
   'part107-drone-test': [
     {
       list: [

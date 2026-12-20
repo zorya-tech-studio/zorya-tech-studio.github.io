@@ -72,6 +72,7 @@ const PROFILES = {
     'resistor-color-code',
     'hvac-calculator',
     'metal-detector',
+    'fpv-drone-builder',
   ],
   financial: ['financial-calculators'],
   health: [
@@ -89,6 +90,7 @@ const PROFILES = {
     'five-tibetan-rites',
     'human-tetris',
     'vocal-range-test',
+    'fpv-drone-builder',
   ],
   vehicle: ['cdl-permit-test', 'truck-fault-codes', 'auto-obd2', 'tire-size-calculator'],
   safety: ['survival-guide'],

@@ -48,6 +48,12 @@ const routes = [
   },
   // App-specific routes
   {
+    path: '/:locale/fpv-drone-builder/privacy-policy',
+    name: 'fpv-drone-builder-privacy',
+    component: () => import('./pages/apps/fpv-drone-builder/FpvDroneBuilderPrivacyPage.vue'),
+    meta: { titleKey: 'fpvDroneBuilder.privacy.title', app: 'fpv-drone-builder' },
+  },
+  {
     path: '/:locale/part107-drone-test/privacy-policy',
     name: 'part107-drone-test-privacy',
     component: () => import('./pages/apps/part107-drone-test/Part107DronePrivacyPage.vue'),
@@ -817,6 +823,14 @@ const routes = [
   {
     path: '/boat-lights/privacy-policy',
     redirect: () => `/${i18n.global.locale.value}/boat-lights/privacy-policy`,
+  },
+  {
+    path: '/fpv-drone-builder/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/fpv-drone-builder/privacy-policy`,
+  },
+  {
+    path: '/fpv-drone-builder/privacy',
+    redirect: () => `/${i18n.global.locale.value}/fpv-drone-builder/privacy-policy`,
   },
   {
     path: '/part107-drone-test/privacy-policy',
