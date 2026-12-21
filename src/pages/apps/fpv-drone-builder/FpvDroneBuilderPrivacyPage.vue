@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('fpvDroneBuilder.name') }} - {{ t('fpvDroneBuilder.subtitle') }}</p>
-    <p class="updated-date">{{ t('fpvDroneBuilder.privacy.updated') }}: 2026-12-20</p>
+    <p class="updated-date">{{ t('fpvDroneBuilder.privacy.updated') }}: 2026-12-21</p>
     <p class="intro-text">{{ t('fpvDroneBuilder.privacy.intro') }}</p>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('fpvDroneBuilder.privacy.summary_title') }}</h2>
@@ -42,6 +42,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
         <li>{{ t('fpvDroneBuilder.privacy.summary_b2') }}</li>
         <li>{{ t('fpvDroneBuilder.privacy.summary_b3') }}</li>
         <li>{{ t('fpvDroneBuilder.privacy.summary_b4') }}</li>
+        <li>{{ t('fpvDroneBuilder.privacy.summary_b5') }}</li>
       </ul>
     </div>
     <div class="policy-section">
@@ -52,6 +53,13 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     <div class="policy-section">
       <h2 class="section-heading">{{ t('fpvDroneBuilder.privacy.crash_title') }}</h2>
       <p class="section-text">{{ t('fpvDroneBuilder.privacy.crash_p1') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('fpvDroneBuilder.privacy.ads_title') }}</h2>
+      <p class="section-text">{{ t('fpvDroneBuilder.privacy.ads_p1') }}</p>
+      <p class="section-text">{{ t('fpvDroneBuilder.privacy.ads_p2') }}</p>
+      <p class="section-text">{{ t('fpvDroneBuilder.privacy.ads_p3') }}</p>
+      <p class="section-text">{{ t('fpvDroneBuilder.privacy.ads_p4') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('fpvDroneBuilder.privacy.permissions_title') }}</h2>
