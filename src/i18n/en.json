@@ -1729,7 +1729,7 @@
     "collect_firebase_title": "Firebase Analytics (Google)",
     "collect_firebase_text": "Collects anonymous usage data such as app opens, screen views, session duration, device model, OS version, country, and language. This data is used to understand how users interact with our apps and to improve functionality. No personally identifiable information is collected.",
     "collect_crashlytics_title": "Firebase Crashlytics (Google)",
-    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder and Irish Dance Music & Steps 3D, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
+    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder, Irish Dance Music & Steps 3D and Japanese Walking Timer 3x3, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
     "collect_admob_title": "Google AdMob",
     "collect_admob_text": "Displays ads within our apps. AdMob may collect device identifiers, IP address, and usage data to serve personalized or non-personalized ads. You can opt out of personalized ads in your device settings. Where consent is required (for example in the EEA and the UK), our apps ask for it through Google’s consent message (User Messaging Platform), and you can change your choice in the app’s privacy options.",
     "use_title": "How We Use Information",
@@ -5898,6 +5898,54 @@
       "b4": "Ads. The app is free and supported by ads (Google AdMob). There are no in-app purchases. A rewarded ad is optional and is always announced first: it unlocks a level, a dance or a faster music speed, or gives a short ad-free break. Ads are never shown while you dance or while practice music plays.",
       "b5": "Your data. Your settings and progress are stored only on your device. Uninstalling the app or clearing its data removes them unless you exported a backup. To the extent permitted by law, we are not liable for lost progress.",
       "b6": "Age. The app is intended for users aged 13 and over."
+    }
+  },
+  "japaneseWalking": {
+    "name": "Japanese Walking Timer 3x3",
+    "subtitle": "Interval walking timer: 3 minutes fast, 3 minutes slow, with cues you hear and feel",
+    "desc_short": "A timer for Japanese interval walking: fast and slow phases with sound, vibration and voice cues, screen-off walking, your own plans, a walk log, streaks and weekly stats. Works offline, no account.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the Japanese Walking Timer 3x3 app for Android (package com.zoryatechstudio.japanesewalking), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The timer, cues, plans and walk log work offline.",
+      "summary_b2": "The app does not use location, GPS, the camera, the microphone or any body or step sensor. It does not collect health data.",
+      "summary_b3": "Your plans, settings and walk log are stored only on your device. We never receive them.",
+      "summary_b4": "The app shows ads through Google AdMob, with consent collected through Google's User Messaging Platform (UMP) where required. An optional one-time purchase removes ads. Anonymous crash reports are sent through Firebase Crashlytics; Google Analytics is not used.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your walking plan, saved plans, settings (cues, theme, language, reminder time) and your walk log (date, duration, fast and slow minutes, cycles and an optional effort rating) are kept in the app's local storage on your device. The app needs no storage permission.",
+      "storage_p2": "You can export the walk log as a CSV file; the file goes only where you choose to save or share it. Uninstalling the app or clearing its data deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob (banner, medium rectangle, interstitial, app open and rewarded formats). To serve and measure ads, the Google Mobile Ads SDK may collect device identifiers (such as the advertising ID), approximate location derived from the IP address, and information about ad interactions. Ads are never shown on the walk timer while you walk.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's User Messaging Platform (UMP) before personalised ads are shown. You can change your choice at any time in Settings. Without consent, only non-personalised ads are shown. Watching a rewarded ad is always optional and always preceded by a notice that says it is an ad, how long it lasts and what you get. Walking, cues, the log, streaks and plan editing never need an ad.",
+      "iap_title": "In-app purchase",
+      "iap_p1": "A one-time purchase \"Remove ads\" is handled by Google Play Billing. We never receive your payment details; Google Play tells the app only whether the purchase is active.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "The app uses Firebase Crashlytics to receive anonymous crash reports (stack trace, device model, Android version, app version and a crash installation identifier). No account, no personal data and nothing about your walks. Google Analytics for Firebase is not used.",
+      "crash_p2": "Firebase privacy information:",
+      "permissions_title": "Permissions",
+      "permissions_p1": "Notifications (POST_NOTIFICATIONS) for the ongoing walk notification and an optional daily reminder; a foreground service of type health with a wake lock (FOREGROUND_SERVICE, FOREGROUND_SERVICE_HEALTH, WAKE_LOCK) so the timer and cues keep running with the screen off; HIGH_SAMPLING_RATE_SENSORS only because Android requires it for that service type, the app reads no sensors; VIBRATE for cues; RECEIVE_BOOT_COMPLETED to restore the reminder after a restart; INTERNET and AD_ID for ads, the consent form and crash reports. No location, camera, microphone, contacts or storage permissions.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "feedback_title": "Feedback by email",
+      "feedback_p1": "If you write to us from Settings, your mail app opens a message to us. It may contain the app name and version, which you can delete before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is intended for teens and adults aged 13 and over and is not directed at children under 13. It does not knowingly collect their personal data.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app's data handling changes and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app is a timer for interval walking (Japanese walking): it switches you between fast and slow walking with sound, vibration and optional voice cues, keeps a walk log, streaks and weekly stats, and works offline without an account.",
+      "b2": "Health. The app is a timer, not medical advice, and makes no medical or weight-loss claims. Walking fast is physical exercise: if you have a health condition, are pregnant or have not exercised for a long time, ask a doctor first. Stop if you feel pain, dizziness or shortness of breath.",
+      "b3": "Safety. Watch the road and your surroundings while walking; do not look at the screen when crossing streets. Cues are designed so you do not need to.",
+      "b4": "Research. The method is attributed to interval walking training research at Shinshu University, Japan. The app is not affiliated with or endorsed by Shinshu University or its researchers.",
+      "b5": "Ads and purchase. The app is free and supported by ads (Google AdMob). A rewarded ad is optional and is always announced first. A one-time purchase through Google Play removes ads; there is no subscription. Walking, cues, the log and plan editing are never behind an ad or a payment.",
+      "b6": "Your data. Your plans and walk log are stored only on your device. Uninstalling the app or clearing its data removes them unless you exported the log. To the extent permitted by law, we are not liable for lost data.",
+      "b7": "Age. The app is intended for users aged 13 and over."
     }
   }
 }

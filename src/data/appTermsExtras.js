@@ -153,6 +153,19 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  'japanese-walking': [
+    {
+      list: [
+        'japaneseWalking.terms.b1',
+        'japaneseWalking.terms.b2',
+        'japaneseWalking.terms.b3',
+        'japaneseWalking.terms.b4',
+        'japaneseWalking.terms.b5',
+        'japaneseWalking.terms.b6',
+        'japaneseWalking.terms.b7',
+      ],
+    },
+  ],
   tonguedrum: [
     {
       list: [

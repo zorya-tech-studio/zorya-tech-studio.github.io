@@ -85,6 +85,7 @@ const PROFILES = {
   physical: [
     'ballet-beginners',
     'irish-dance-3d',
+    'japanese-walking',
     'line-dance',
     'kpop-dance-3d',
     'kpop-dance-lessons',

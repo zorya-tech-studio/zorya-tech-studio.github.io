@@ -114,6 +114,12 @@ const routes = [
     meta: { titleKey: 'irishDance3d.privacy.title', app: 'irish-dance-3d' },
   },
   {
+    path: '/:locale/japanese-walking/privacy-policy',
+    name: 'japanese-walking-privacy',
+    component: () => import('./pages/apps/japanese-walking/JapaneseWalkingPrivacyPage.vue'),
+    meta: { titleKey: 'japaneseWalking.privacy.title', app: 'japanese-walking' },
+  },
+  {
     path: '/:locale/tonguedrum/privacy-policy',
     name: 'tonguedrum-privacy',
     component: () => import('./pages/apps/tonguedrum/TonguedrumPrivacyPage.vue'),
@@ -753,6 +759,10 @@ const routes = [
   {
     path: '/irish-dance-3d/privacy-policy',
     redirect: () => `/${i18n.global.locale.value}/irish-dance-3d/privacy-policy`,
+  },
+  {
+    path: '/japanese-walking/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/japanese-walking/privacy-policy`,
   },
   {
     path: '/tonguedrum/privacy-policy',
