@@ -153,6 +153,18 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  'resin-calculator': [
+    {
+      list: [
+        'resinCalculator.terms.b1',
+        'resinCalculator.terms.b2',
+        'resinCalculator.terms.b3',
+        'resinCalculator.terms.b4',
+        'resinCalculator.terms.b5',
+        'resinCalculator.terms.b6',
+      ],
+    },
+  ],
   'japanese-walking': [
     {
       list: [

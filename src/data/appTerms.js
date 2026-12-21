@@ -56,6 +56,7 @@ const PROFILES = {
     'sudokulens',
     'cube-solver-3d',
     'metal-detector',
+    'resin-calculator',
   ],
   construction: [
     'tile-calculator',
@@ -65,6 +66,7 @@ const PROFILES = {
     'landscaping-calculator',
     'pool-chemistry',
     'metal-detector',
+    'resin-calculator',
   ],
   electrical: [
     'wire-size-calc',

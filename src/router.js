@@ -114,6 +114,12 @@ const routes = [
     meta: { titleKey: 'irishDance3d.privacy.title', app: 'irish-dance-3d' },
   },
   {
+    path: '/:locale/resin-calculator/privacy-policy',
+    name: 'resin-calculator-privacy',
+    component: () => import('./pages/apps/resin-calculator/ResinCalculatorPrivacyPage.vue'),
+    meta: { titleKey: 'resinCalculator.privacy.title', app: 'resin-calculator' },
+  },
+  {
     path: '/:locale/japanese-walking/privacy-policy',
     name: 'japanese-walking-privacy',
     component: () => import('./pages/apps/japanese-walking/JapaneseWalkingPrivacyPage.vue'),
@@ -759,6 +765,10 @@ const routes = [
   {
     path: '/irish-dance-3d/privacy-policy',
     redirect: () => `/${i18n.global.locale.value}/irish-dance-3d/privacy-policy`,
+  },
+  {
+    path: '/resin-calculator/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/resin-calculator/privacy-policy`,
   },
   {
     path: '/japanese-walking/privacy-policy',

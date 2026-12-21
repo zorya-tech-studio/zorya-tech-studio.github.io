@@ -1729,7 +1729,7 @@
     "collect_firebase_title": "Firebase Analytics (Google)",
     "collect_firebase_text": "Collects anonymous usage data such as app opens, screen views, session duration, device model, OS version, country, and language. This data is used to understand how users interact with our apps and to improve functionality. No personally identifiable information is collected.",
     "collect_crashlytics_title": "Firebase Crashlytics (Google)",
-    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder, Irish Dance Music & Steps 3D and Japanese Walking: Timer & Log, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
+    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder, Irish Dance Music & Steps 3D, Japanese Walking: Timer & Log and Epoxy Resin Calculator, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
     "collect_admob_title": "Google AdMob",
     "collect_admob_text": "Displays ads within our apps. AdMob may collect device identifiers, IP address, and usage data to serve personalized or non-personalized ads. You can opt out of personalized ads in your device settings. Where consent is required (for example in the EEA and the UK), our apps ask for it through Google’s consent message (User Messaging Platform), and you can change your choice in the app’s privacy options.",
     "use_title": "How We Use Information",
@@ -5952,6 +5952,48 @@
       "b5": "Ads and purchase. The app is free and supported by ads (Google AdMob). A rewarded ad is optional and is always announced first. A one-time purchase through Google Play removes ads; there is no subscription. Walking, cues, the log and plan editing are never behind an ad or a payment.",
       "b6": "Your data. Your plans and walk log are stored only on your device. Uninstalling the app or clearing its data removes them unless you exported the log. To the extent permitted by law, we are not liable for lost data.",
       "b7": "Age. The app is intended for users aged 13 and over."
+    }
+  },
+  "resinCalculator": {
+    "name": "Epoxy Resin Calculator",
+    "subtitle": "Resin volume and A:B mix calculator with a pot life timer",
+    "desc_short": "Work out how much epoxy resin you need and how to split it by the A:B mix ratio, run a pot life timer and read a short guide. Works offline, no account.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the Epoxy Resin Calculator app for Android (package com.zoryatechstudio.resin_calculator), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in and no server of our own. The calculator, the pot life timer and the guide work offline.",
+      "summary_b2": "We, the developer, do not collect personal data.",
+      "summary_b3": "Your settings and calculation history are stored only on your device. We never receive them.",
+      "summary_b4": "The app shows ads through Google AdMob, with consent collected through Google's User Messaging Platform (UMP) where required; you can reopen the privacy options from Settings. Crash reports are sent through Firebase Crashlytics.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Your settings and calculation history are kept in the app's local storage on your device (shared preferences). Uninstalling the app or clearing its data deletes them.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob. To serve and measure ads, the Google Mobile Ads SDK may collect device identifiers (such as the advertising ID), approximate location derived from the IP address, and information about ad interactions.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's User Messaging Platform (UMP) before personalised ads are shown. You can change your choice at any time by reopening the privacy options in Settings. Without consent, only non-personalised ads are shown.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "The app uses Firebase Crashlytics to receive crash reports: device model, OS version, crash stack traces and app version. They contain no personal data.",
+      "crash_p2": "Firebase privacy information:",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "links_title": "External links",
+      "links_p1": "Links in the app open in your external browser. Websites you visit there have their own privacy policies.",
+      "children_title": "Children",
+      "children_p1": "The app is not directed at children and does not knowingly collect personal data from children.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app's data handling changes and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app is an offline calculator for epoxy resin: it estimates the volume of resin you need, splits it into parts A and B by the mix ratio, runs a pot life timer and includes a short guide. No account is needed.",
+      "b2": "Accuracy. Results are estimates. Always follow the resin manufacturer's mix ratio, pot life and safety data sheet; they take precedence over the app. Mix a small test batch first when in doubt.",
+      "b3": "Safety. Epoxy resin and hardener are chemicals: work in a ventilated area, wear gloves and eye protection and keep them away from children and pets.",
+      "b4": "Ads. The app is free and supported by ads (Google AdMob).",
+      "b5": "Your data. Settings and history are stored only on your device. Uninstalling the app or clearing its data removes them. To the extent permitted by law, we are not liable for lost data.",
+      "b6": "Children. The app is not directed at children."
     }
   }
 }

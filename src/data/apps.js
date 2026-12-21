@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'resin-calculator',
+    nameKey: 'resinCalculator.name',
+    subtitleKey: 'resinCalculator.subtitle',
+    descKey: 'resinCalculator.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'calculators',
+    tags: ['Android', 'Epoxy', 'Resin', 'Calculator', 'Offline'],
+    icon: '/apps/resin-calculator/icon.png',
+    privacyRoute: (locale) => `/${locale}/resin-calculator/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/resin-calculator/terms-of-use`,
+  },
+  {
     slug: 'fpv-drone-builder',
     nameKey: 'fpvDroneBuilder.name',
     subtitleKey: 'fpvDroneBuilder.subtitle',
