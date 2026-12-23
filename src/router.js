@@ -114,6 +114,12 @@ const routes = [
     meta: { titleKey: 'irishDance3d.privacy.title', app: 'irish-dance-3d' },
   },
   {
+    path: '/:locale/oud/privacy-policy',
+    name: 'oud-privacy',
+    component: () => import('./pages/apps/oud/OudPrivacyPage.vue'),
+    meta: { titleKey: 'oud.privacy.title', app: 'oud' },
+  },
+  {
     path: '/:locale/resin-calculator/privacy-policy',
     name: 'resin-calculator-privacy',
     component: () => import('./pages/apps/resin-calculator/ResinCalculatorPrivacyPage.vue'),
@@ -765,6 +771,10 @@ const routes = [
   {
     path: '/irish-dance-3d/privacy-policy',
     redirect: () => `/${i18n.global.locale.value}/irish-dance-3d/privacy-policy`,
+  },
+  {
+    path: '/oud/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/oud/privacy-policy`,
   },
   {
     path: '/resin-calculator/privacy-policy',

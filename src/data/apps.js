@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'oud',
+    nameKey: 'oud.name',
+    subtitleKey: 'oud.subtitle',
+    descKey: 'oud.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'tools',
+    tags: ['Android', 'Oud', 'Maqam', 'Tuner', 'Music'],
+    icon: '/apps/oud/icon.png',
+    privacyRoute: (locale) => `/${locale}/oud/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/oud/terms-of-use`,
+  },
+  {
     slug: 'resin-calculator',
     nameKey: 'resinCalculator.name',
     subtitleKey: 'resinCalculator.subtitle',

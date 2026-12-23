@@ -45,6 +45,7 @@ const PROFILES = {
     'trumpet-fingering',
     'saxophone',
     'baglama',
+    'oud',
     'piano-tuner',
     'ocarina',
     'harmonica',

@@ -230,6 +230,11 @@ export const APP_TERMS_EXTRAS = {
       ],
     },
   ],
+  oud: [
+    {
+      list: ['oud.terms.b1', 'oud.terms.b2', 'oud.terms.b3', 'oud.terms.b4', 'oud.terms.b5'],
+    },
+  ],
   baglama: [
     {
       list: [
