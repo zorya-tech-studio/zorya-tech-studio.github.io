@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('chargingSpeed.name') }} — {{ t('chargingSpeed.subtitle') }}</p>
-    <p class="updated-date">{{ t('chargingSpeed.privacy.updated') }}: 2026-11-11</p>
+    <p class="updated-date">{{ t('chargingSpeed.privacy.updated') }}: 2026-12-25</p>
     <p class="intro-text">{{ t('chargingSpeed.privacy.intro') }}</p>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('chargingSpeed.privacy.summary_title') }}</h2>
@@ -52,6 +52,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     <div class="policy-section">
       <h2 class="section-heading">{{ t('chargingSpeed.privacy.ads_title') }}</h2>
       <p class="section-text">{{ t('chargingSpeed.privacy.ads_p1') }}</p>
+      <p class="section-text">{{ t('chargingSpeed.privacy.ads_p2') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('chargingSpeed.privacy.notif_title') }}</h2>
