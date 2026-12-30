@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('kingsCorner.name') }} — {{ t('kingsCorner.subtitle') }}</p>
-    <p class="updated-date">{{ t('kingsCorner.privacy.updated') }}: 2026-10-23</p>
+    <p class="updated-date">{{ t('kingsCorner.privacy.updated') }}: 2026-12-31</p>
     <p class="intro-text">{{ t('kingsCorner.privacy.intro') }}</p>
 
     <div class="policy-section">
@@ -67,6 +67,11 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
         <li>{{ t('kingsCorner.privacy.s5_l3') }}</li>
       </ul>
       <p class="section-text">{{ t('kingsCorner.privacy.s5_p2') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('kingsCorner.privacy.crash_title') }}</h2>
+      <p class="section-text">{{ t('kingsCorner.privacy.crash_p1') }}</p>
+      <p class="section-text">{{ t('kingsCorner.privacy.crash_p2') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('kingsCorner.privacy.s6_title') }}</h2>
