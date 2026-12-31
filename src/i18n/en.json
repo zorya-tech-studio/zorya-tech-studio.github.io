@@ -1729,7 +1729,7 @@
     "collect_firebase_title": "Firebase Analytics (Google)",
     "collect_firebase_text": "Collects anonymous usage data such as app opens, screen views, session duration, device model, OS version, country, and language. This data is used to understand how users interact with our apps and to improve functionality. No personally identifiable information is collected.",
     "collect_crashlytics_title": "Firebase Crashlytics (Google)",
-    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder, Irish Dance Music & Steps 3D, Japanese Walking: Timer & Log, Epoxy Resin Calculator, Oud Tuner & Maqam and Kings Corner Card Game Offline, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
+    "collect_crashlytics_text": "Some apps, such as Spectrum Analyzer: Octave RTA, Magnetometer & Metal Detector, English Idioms & Phrasal Verbs, Detective Cases: Harbor Noir, Pinochle Offline: Card Game, Briscola: Card Games Offline, Trumpet Fingering Chart: Tuner, Baglama Tuner: Saz & Cura, Harmonium: Sargam & Raag, Saxophone Fingering & Tuner, Harmonica: Tuner, Bends & Tabs, Tongue Drum & Handpan Songs, Ocarina: Fingering & Songs, Piano Tuner & Tuning Check, Morse Code Trainer, Boat Lights: COLREGS & Buoys, Part 107 Sectional Chart Prep, FPV Drone Builder, Irish Dance Music & Steps 3D, Japanese Walking: Timer & Log, Epoxy Resin Calculator, Oud Tuner & Maqam, SQL Query Practice & Tutorial and Kings Corner Card Game Offline, use Firebase Crashlytics instead of analytics. If the app crashes, technical crash data (device model, Android version, app version, stack trace) may be sent to Google to help us fix the problem. It contains no personal data, no audio and no sensor readings. Analytics are turned off in these apps.",
     "collect_admob_title": "Google AdMob",
     "collect_admob_text": "Displays ads within our apps. AdMob may collect device identifiers, IP address, and usage data to serve personalized or non-personalized ads. You can opt out of personalized ads in your device settings. Where consent is required (for example in the EEA and the UK), our apps ask for it through Google’s consent message (User Messaging Platform), and you can change your choice in the app’s privacy options.",
     "use_title": "How We Use Information",
@@ -6047,6 +6047,54 @@
       "b3": "Songs. The included melodies are traditional or public-domain tunes and our own exercises, arranged for practice. Files you import (MusicXML, MIDI) must be ones you have the right to use.",
       "b4": "Ads. The app is supported by ads (Google AdMob). A rewarded ad is optional: it gives ad-free time or unlocks an extra such as a maqam pack, extra tunings, advanced ear-training levels or a recording export, and the tuner, the main tunings, the core maqamat, the first lessons and the free songs are free.",
       "b5": "Your data. Your settings, progress and recordings are stored only on your device. Uninstalling the app or clearing its data removes them. To the extent permitted by law, we are not liable for lost progress or recordings. The app is intended for users aged 13 and over."
+    }
+  },
+  "learnSqlQueries": {
+    "name": "SQL Query Practice & Tutorial",
+    "subtitle": "Offline SQL lessons where you write real queries and every answer is checked",
+    "desc_short": "SQL query practice with lessons: write queries on a real SQLite database in your phone, get mistakes explained in plain words, practise interview questions and a timed job test. Works offline, no account.",
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated",
+      "intro": "This policy explains how the SQL Query Practice & Tutorial app for Android (package com.zoryatechstudio.sqlqueries; the app shows its name as Learn SQL Queries: Offline or Learn SQL Offline), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "summary_title": "Summary",
+      "summary_b1": "No account, no sign-in, no analytics and no server of our own. Lessons, tasks, the sandbox, the job test and the reference work offline.",
+      "summary_b2": "The queries you write run in a SQLite database inside your phone. They are never sent to us.",
+      "summary_b3": "Your progress, settings and the name on your certificate are stored only on your device. We never receive them.",
+      "summary_b4": "The app shows ads through Google AdMob, with consent collected through Google's User Messaging Platform (UMP) where required. Anonymous crash reports are sent through Firebase Crashlytics; Google Analytics is turned off.",
+      "storage_title": "Data stored on your device",
+      "storage_p1": "Completed lessons, stars, XP, streak, mistakes to review, job test results, achievements, unlocks, ad-free time, settings (language, theme, daily goal, reminder) and the name you type for a certificate are kept in the app's local storage on your device.",
+      "storage_p2": "Uninstalling the app or clearing its data deletes this information. If Android backup is turned on in your phone settings, Android may include it in your own Google backup; that backup is managed by Google under your account, and we have no access to it.",
+      "files_title": "Backup files and sharing",
+      "files_p1": "You can save your progress to a file, send that file or a certificate image through the Android share menu, and restore progress from a file you pick. This happens only when you choose it, and you decide where the file goes. The app reads only the file you pick.",
+      "ads_title": "Advertising (Google AdMob)",
+      "ads_p1": "The app is free and shows ads from Google AdMob (banner and full-screen formats, and optional rewarded ads). To serve and measure ads, the Google Mobile Ads SDK may collect device identifiers (such as the advertising ID), approximate location derived from the IP address, ad interactions and diagnostic data. We do not receive this data in a form that identifies you.",
+      "ads_p2": "Google's use of data is governed by its own policy:",
+      "ads_p3": "In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's User Messaging Platform (UMP) before personalised ads are shown. Where this choice applies, you can change it at any time in Settings, Privacy options. You can also reset or delete your advertising ID in the Android settings.",
+      "crash_title": "Crash reports (Firebase Crashlytics)",
+      "crash_p1": "The app uses Firebase Crashlytics to receive anonymous crash reports (stack trace, device model, Android version, app version and a crash installation identifier). No account and no name are attached. Google Analytics is turned off. Reports are used only to fix errors.",
+      "crash_p2": "Firebase privacy information:",
+      "notifications_title": "Reminders",
+      "notifications_p1": "The daily reminder is off until you turn it on in Settings. It is scheduled and shown locally on your device; no data is sent to us or to a push service. You can turn it off at any time.",
+      "rating_title": "Rating the app",
+      "rating_p1": "The app may ask you to rate it through the Google Play in-app review. The review is handled by Google Play; we do not receive your rating together with any data about you.",
+      "permissions_title": "Permissions",
+      "permissions_p1": "The app uses the notifications permission (only for the reminder, asked when you turn it on), the permission to reschedule the reminder after a restart, and the internet and advertising ID permissions for ads and crash reports. It does not ask for the camera, microphone, contacts or location.",
+      "feedback_title": "Feedback by email",
+      "feedback_p1": "If you write to us from Settings, your mail app opens a message with the app version, Android version, device model and app language, so that we can find the problem. You can delete these lines before sending. We use your email only to answer you.",
+      "children_title": "Children",
+      "children_p1": "The app is rated for ages 13 and over and is not directed at children under 13. It does not knowingly collect their personal data.",
+      "changes_title": "Changes",
+      "changes_p1": "We will update this page when the app's data handling changes and change the date above.",
+      "contact_title": "Contact",
+      "contact_text": "Questions about this policy:"
+    },
+    "terms": {
+      "b1": "The app teaches SQL: short lessons, tasks with checked answers, a query sandbox, a reference, interview questions, a timed job test, daily practice and certificates created on your device. It works offline; only ads and crash reports need the internet.",
+      "b2": "Learning only. The job test, interview questions and certificates are practice tools made by Zorya Tech Studio. They are not an official qualification, and we do not promise that you will pass a test or an interview or get a job.",
+      "b3": "SQL engine. Queries in the app run on SQLite. Other database systems may differ in syntax, functions and results, so check important queries in the system you actually use. The practice data is invented.",
+      "b4": "Ads. The app is supported by ads (Google AdMob) and has nothing to buy. A rewarded ad is optional: it gives ad-free time or an extra such as a solution or one more job test attempt. All lessons, tasks and certificates are free.",
+      "b5": "Your data. Your progress and settings are stored only on your device. Uninstalling the app or clearing its data removes them, so save a backup file if you need them. To the extent permitted by law, we are not liable for lost progress. The app is intended for users aged 13 and over."
     }
   }
 }

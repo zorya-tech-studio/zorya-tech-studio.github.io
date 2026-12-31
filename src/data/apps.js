@@ -10,6 +10,19 @@
  */
 export const apps = [
   {
+    slug: 'learn-sql-queries',
+    nameKey: 'learnSqlQueries.name',
+    subtitleKey: 'learnSqlQueries.subtitle',
+    descKey: 'learnSqlQueries.desc_short',
+    platform: 'Android',
+    status: 'released',
+    category: 'reference',
+    tags: ['Android', 'SQL', 'Course', 'Interview', 'Offline'],
+    icon: '/apps/learn-sql-queries/icon.png',
+    privacyRoute: (locale) => `/${locale}/learn-sql-queries/privacy-policy`,
+    offerRoute: (locale) => `/${locale}/learn-sql-queries/terms-of-use`,
+  },
+  {
     slug: 'oud',
     nameKey: 'oud.name',
     subtitleKey: 'oud.subtitle',

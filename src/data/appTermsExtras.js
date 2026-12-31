@@ -8,6 +8,17 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'learn-sql-queries': [
+    {
+      list: [
+        'learnSqlQueries.terms.b1',
+        'learnSqlQueries.terms.b2',
+        'learnSqlQueries.terms.b3',
+        'learnSqlQueries.terms.b4',
+        'learnSqlQueries.terms.b5',
+      ],
+    },
+  ],
   'fpv-drone-builder': [
     {
       list: [

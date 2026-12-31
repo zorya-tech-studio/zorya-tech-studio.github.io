@@ -114,6 +114,16 @@ const routes = [
     meta: { titleKey: 'irishDance3d.privacy.title', app: 'irish-dance-3d' },
   },
   {
+    path: '/:locale/learn-sql-queries/privacy-policy',
+    name: 'learn-sql-queries-privacy',
+    component: () => import('./pages/apps/learn-sql-queries/LearnSqlQueriesPrivacyPage.vue'),
+    meta: { titleKey: 'learnSqlQueries.privacy.title', app: 'learn-sql-queries' },
+  },
+  {
+    path: '/learn-sql-queries/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/learn-sql-queries/privacy-policy`,
+  },
+  {
     path: '/:locale/oud/privacy-policy',
     name: 'oud-privacy',
     component: () => import('./pages/apps/oud/OudPrivacyPage.vue'),
