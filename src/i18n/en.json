@@ -6056,7 +6056,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "updated": "Last updated",
-      "intro": "This policy explains how the SQL Query Practice & Tutorial app for Android (package com.zoryatechstudio.sqlqueries; the app shows its name as Learn SQL Queries: Offline or Learn SQL Offline), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
+      "intro": "This policy explains how the SQL Query Practice & Tutorial app for Android (package com.zoryatechstudio.sqlqueries; inside the app and under its icon the name is SQL Query Practice), made by Zorya Tech Studio, handles your information. It supplements the Zorya Tech Studio privacy policy.",
       "summary_title": "Summary",
       "summary_b1": "No account, no sign-in, no analytics and no server of our own. Lessons, tasks, the sandbox, the job test and the reference work offline.",
       "summary_b2": "The queries you write run in a SQLite database inside your phone. They are never sent to us.",

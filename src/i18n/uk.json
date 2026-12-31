@@ -6056,7 +6056,7 @@
     "privacy": {
       "title": "Політика конфіденційності",
       "updated": "Останнє оновлення",
-      "intro": "Ця політика пояснює, як застосунок «SQL тренажер: запити й уроки» для Android (пакет com.zoryatechstudio.sqlqueries; англійською SQL Query Practice & Tutorial, у самому застосунку назва Learn SQL Queries: Offline або Learn SQL Offline), створений Zorya Tech Studio, поводиться з вашою інформацією. Вона доповнює політику конфіденційності Zorya Tech Studio.",
+      "intro": "Ця політика пояснює, як застосунок «SQL тренажер: запити й уроки» для Android (пакет com.zoryatechstudio.sqlqueries; англійською SQL Query Practice & Tutorial, у самому застосунку й під іконкою назва «SQL тренажер», англійською SQL Query Practice), створений Zorya Tech Studio, поводиться з вашою інформацією. Вона доповнює політику конфіденційності Zorya Tech Studio.",
       "summary_title": "Коротко",
       "summary_b1": "Немає акаунта, входу, аналітики й власного сервера. Уроки, завдання, пісочниця, SQL-тест і довідник працюють офлайн.",
       "summary_b2": "Ваші запити виконуються в базі SQLite всередині телефона. Нам вони ніколи не надсилаються.",
