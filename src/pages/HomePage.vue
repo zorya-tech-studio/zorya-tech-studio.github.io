@@ -6,8 +6,6 @@ import AppsSection from '../components/AppsSection.vue'
 import ServicesPromoSection from '../components/ServicesPromoSection.vue'
 import ContactSection from '../components/ContactSection.vue'
 
-let observer
-
 // ──────────────────────────────────────────────────────────────────────
 // Космічний пил за курсором. Легкий canvas на весь екран (pointer-events
 // none); частинки спавняться лише коли курсор над космічним полем (нижче
@@ -171,21 +169,6 @@ function onDustVisibility() {
 }
 
 onMounted(() => {
-  observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible')
-        }
-      })
-    },
-    { threshold: 0.15 },
-  )
-
-  document.querySelectorAll('.fade-section').forEach((el) => {
-    observer.observe(el)
-  })
-
   // — Космічний пил —
   dustReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   dustCtx = dustEl.value.getContext('2d')
@@ -201,7 +184,6 @@ onMounted(() => {
 })
 
 onUnmounted(() => {
-  observer?.disconnect()
   if (dustAnimId !== null) cancelAnimationFrame(dustAnimId)
   window.removeEventListener('resize', onDustResize)
   document.removeEventListener('visibilitychange', onDustVisibility)
@@ -219,16 +201,15 @@ onUnmounted(() => {
   <canvas ref="dustEl" class="cosmic-dust" aria-hidden="true" />
   <!-- Космічний переливний градієнт під усім контентом нижче банера. -->
   <div ref="fieldEl" class="cosmic-field">
-    <div class="fade-section">
+    <div v-reveal>
       <AboutSection />
     </div>
-    <div class="fade-section">
-      <AppsSection />
-    </div>
-    <div class="fade-section">
+    <!-- No wrapper reveal here: the heading and every card reveal on their own. -->
+    <AppsSection />
+    <div v-reveal>
       <ServicesPromoSection />
     </div>
-    <div class="fade-section">
+    <div v-reveal>
       <ContactSection />
     </div>
   </div>

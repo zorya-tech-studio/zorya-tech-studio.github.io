@@ -20,7 +20,7 @@ const stats = [
       <p>{{ t('about.p2') }}</p>
     </div>
     <dl class="about-stats">
-      <div v-for="(s, i) in stats" :key="s.key" v-reveal="i" class="about-stat">
+      <div v-for="s in stats" :key="s.key" v-reveal class="about-stat">
         <dt class="about-stat__label">{{ t(`about.${s.key}`) }}</dt>
         <dd class="about-stat__value">
           <span v-count-up="s.value" />

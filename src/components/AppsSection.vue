@@ -16,7 +16,7 @@ const featuredApps = computed(() => apps.slice(0, HOMEPAGE_APPS_LIMIT))
 
 <template>
   <section id="apps" class="section apps">
-    <div class="apps-head">
+    <div v-reveal class="apps-head">
       <div>
         <p class="section-eyebrow">{{ t('apps.eyebrow') }}</p>
         <h2 class="section-title">{{ t('apps.title') }}</h2>
@@ -42,9 +42,9 @@ const featuredApps = computed(() => apps.slice(0, HOMEPAGE_APPS_LIMIT))
 
     <div class="card-grid">
       <div
-        v-for="(app, i) in featuredApps"
+        v-for="app in featuredApps"
         :key="app.slug"
-        v-reveal="i"
+        v-reveal
         v-tilt
         class="app-card app-card--clickable"
         @click="router.push(app.privacyRoute(locale))"

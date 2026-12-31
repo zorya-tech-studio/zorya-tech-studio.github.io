@@ -14,11 +14,8 @@
  * Live site: SITE_URL=https://zorya-tech-studio.github.io npm run check:urls (after a deploy).
  * Chromium: uses Playwright's browser; set CHROME=<path to chrome.exe> to use another one.
  */
-import http from 'http'
-import { existsSync, readFileSync, readdirSync, statSync } from 'fs'
-import { extname, join } from 'path'
-import { homedir } from 'os'
-import { chromium } from 'playwright'
+import { existsSync, readFileSync } from 'fs'
+import { NO_CHROMIUM, launchChromium, serveDist } from './browser.mjs'
 import { termsAliasPaths, termsPath, termsSlugs } from '../src/data/termsRoutes.js'
 import { apps } from '../src/data/apps.js'
 
@@ -31,43 +28,7 @@ if (!LIVE && !existsSync('dist/index.html')) {
   process.exit(1)
 }
 
-// --- GitHub Pages-like static server ---
-const TYPES = {
-  '.html': 'text/html',
-  '.js': 'text/javascript',
-  '.css': 'text/css',
-  '.png': 'image/png',
-  '.webp': 'image/webp',
-  '.svg': 'image/svg+xml',
-  '.json': 'application/json',
-  '.xml': 'application/xml',
-  '.woff2': 'font/woff2',
-  '.ico': 'image/x-icon',
-  '.txt': 'text/plain',
-  '.jpg': 'image/jpeg',
-}
-const server = LIVE
-  ? null
-  : http
-      .createServer((req, res) => {
-        const u = decodeURIComponent(new URL(req.url, 'http://x').pathname)
-        let f = join('dist', u)
-        if (existsSync(f) && statSync(f).isDirectory()) {
-          if (!u.endsWith('/')) {
-            res.writeHead(301, { Location: u + '/' })
-            return res.end()
-          }
-          f = join(f, 'index.html')
-        }
-        if (existsSync(f) && statSync(f).isFile()) {
-          res.writeHead(200, { 'Content-Type': TYPES[extname(f)] || 'application/octet-stream' })
-          return res.end(readFileSync(f))
-        }
-        res.writeHead(404, { 'Content-Type': 'text/html' })
-        res.end(readFileSync('dist/404.html'))
-      })
-      .listen(0, '127.0.0.1')
-if (server) await new Promise((r) => server.once('listening', r))
+const server = LIVE ? null : await serveDist()
 const BASE = LIVE || `http://127.0.0.1:${server.address().port}`
 
 // --- URL list ---
@@ -88,34 +49,11 @@ const list = [...urls]
 const appSlugs = new Set(apps.map((a) => a.slug))
 
 // --- Browser ---
-function findChrome() {
-  if (process.env.CHROME) return process.env.CHROME
-  const dir = join(homedir(), 'AppData/Local/ms-playwright')
-  if (!existsSync(dir)) return undefined
-  for (const d of readdirSync(dir)
-    .filter((n) => n.startsWith('chromium-'))
-    .sort()
-    .reverse()) {
-    for (const sub of ['chrome-win64/chrome.exe', 'chrome-win/chrome.exe']) {
-      const p = join(dir, d, sub)
-      if (existsSync(p)) return p
-    }
-  }
-  return undefined
-}
-let browser
-try {
-  browser = await chromium.launch()
-} catch {
-  const exe = findChrome()
-  if (!exe) {
-    console.error(
-      'check-urls: no Chromium found. Run `npx playwright install chromium` or set CHROME=<path>.',
-    )
-    server?.close()
-    process.exit(1)
-  }
-  browser = await chromium.launch({ executablePath: exe })
+const browser = await launchChromium()
+if (!browser) {
+  console.error(`check-urls: ${NO_CHROMIUM}`)
+  server?.close()
+  process.exit(1)
 }
 const ctx = await browser.newContext({ locale: 'en-US' })
 await ctx.route(/googletagmanager|google-analytics|fonts\.(googleapis|gstatic)/, (r) => r.abort())

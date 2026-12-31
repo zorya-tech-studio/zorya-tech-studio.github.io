@@ -8,7 +8,8 @@ export const reducedMotion = () =>
 const finePointer = () =>
   canMatch && window.matchMedia('(hover: hover) and (pointer: fine)').matches
 
-// --- Scroll progress → --scroll-p (0..1) on <html>; drives the dawn tint and the reading bar ---
+// --- Scroll progress → --scroll-p (0..1) on <body> (dawn tint) and the reading bar ---
+// --scroll-p is registered as non-inherited (style.css): inherited from <html> it restyled every card on every scroll frame.
 function initScrollProgress() {
   const root = document.documentElement
   let queued = false
@@ -16,7 +17,8 @@ function initScrollProgress() {
     queued = false
     const max = root.scrollHeight - window.innerHeight
     const p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0
-    root.style.setProperty('--scroll-p', p.toFixed(4))
+    document.body.style.setProperty('--scroll-p', p.toFixed(4))
+    document.querySelector('.read-progress')?.style.setProperty('--scroll-p', p.toFixed(4))
     root.classList.toggle('is-long-page', max > window.innerHeight * 1.5)
     root.classList.toggle('is-scrolled', window.scrollY > 40)
   }
@@ -61,40 +63,73 @@ function initCursorGlow() {
   document.documentElement.addEventListener('pointerleave', () => glow.classList.remove('is-on'))
 }
 
-// --- v-reveal: fade/slide in when scrolled into view, staggered by the --i style var ---
+// --- v-reveal: one short fade/slide when the element scrolls into view. ---
+// The element is hidden (.reveal-wait) only while it waits off screen, and is shown at once, without animation, whenever the scroll
+// is too fast for a reveal to be seen: on a fling, a jump to the end or a restored position there must never be a blank card.
+const REVEAL_LEAD = 40 // px below the fold where the reveal starts
+const REVEAL_FAST = 2.5 // px/ms
+const REVEAL_JUMP = 250 // px in one frame
+const REVEAL_STAGGER = 50 // ms between cards that appear together
+const REVEAL_STAGGER_MAX = 3 // steps, so no card waits longer than 150 ms
+const waiting = new Set()
 let revealObserver = null
-function getRevealObserver() {
-  if (!revealObserver) {
-    revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-in')
-            revealObserver.unobserve(entry.target)
-          }
-        })
-      },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
-    )
+let lastY = 0
+let lastT = 0
+
+function settle(el) {
+  waiting.delete(el)
+  revealObserver?.unobserve(el)
+  el.classList.remove('reveal-wait')
+}
+function reveal(el, step) {
+  settle(el)
+  el.style.setProperty('--reveal-delay', `${Math.min(step, REVEAL_STAGGER_MAX) * REVEAL_STAGGER}ms`)
+  el.classList.add('reveal-run')
+  const done = (e) => {
+    if (e.target !== el) return
+    el.classList.remove('reveal-run')
+    el.style.removeProperty('--reveal-delay')
+    el.removeEventListener('animationend', done)
+    el.removeEventListener('animationcancel', done)
   }
-  return revealObserver
+  el.addEventListener('animationend', done)
+  el.addEventListener('animationcancel', done)
+}
+function onRevealScroll() {
+  const now = window.performance.now()
+  const dy = window.scrollY - lastY
+  const dt = Math.max(1, now - lastT)
+  lastY = window.scrollY
+  lastT = now
+  if (!waiting.size || (Math.abs(dy) < REVEAL_JUMP && Math.abs(dy) / dt < REVEAL_FAST)) return
+  // Read all positions first, then write, to avoid layout thrashing.
+  const limit = window.innerHeight * 2.5
+  const near = [...waiting].filter((el) => el.getBoundingClientRect().top < limit)
+  near.forEach(settle)
+}
+function initReveal() {
+  if (!('IntersectionObserver' in window)) return
+  revealObserver = new IntersectionObserver(
+    (entries) => {
+      let step = 0
+      entries.forEach(({ target, isIntersecting, boundingClientRect }) => {
+        if (!waiting.has(target)) return
+        if (boundingClientRect.bottom <= 0) settle(target)
+        else if (isIntersecting) reveal(target, step++)
+      })
+    },
+    { rootMargin: `0px 0px ${REVEAL_LEAD}px 0px` },
+  )
+  window.addEventListener('scroll', onRevealScroll, { passive: true })
 }
 const vReveal = {
-  mounted(el, binding) {
-    if (typeof binding.value === 'number') el.style.setProperty('--i', String(binding.value))
-    el.classList.add('reveal')
-    if (reducedMotion()) {
-      el.classList.add('is-in')
-      return
-    }
-    getRevealObserver().observe(el)
+  mounted(el) {
+    if (!revealObserver || reducedMotion()) return
+    el.classList.add('reveal-wait')
+    waiting.add(el)
+    revealObserver.observe(el)
   },
-  updated(el, binding) {
-    if (typeof binding.value === 'number') el.style.setProperty('--i', String(binding.value))
-  },
-  unmounted(el) {
-    revealObserver?.unobserve(el)
-  },
+  unmounted: settle,
 }
 
 // --- v-tilt: 3D tilt toward the pointer + gold edge light at the pointer position ---
@@ -179,7 +214,11 @@ function runCount(el, target) {
 const vCountUp = {
   mounted(el, binding) {
     const target = Number(binding.value) || 0
-    el.textContent = reducedMotion() ? String(target) : '0'
+    if (reducedMotion() || !('IntersectionObserver' in window)) {
+      el.textContent = String(target)
+      return
+    }
+    el.textContent = '0'
     const io = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
@@ -226,10 +265,16 @@ function sampleIcon(img) {
     /* cross-origin or decode failure: keep the default gold glow */
   }
 }
+// The glow is visible on hover only, so the icon is sampled on the first hover and never while scrolling.
 const vIconGlow = {
   mounted(el) {
-    if (el.complete && el.naturalWidth) sampleIcon(el)
-    else el.addEventListener('load', () => sampleIcon(el), { once: true })
+    const card = el.closest('.app-card') || el.parentElement
+    const sample = () => {
+      if (!el.complete || !el.naturalWidth) return
+      card.removeEventListener('pointerenter', sample)
+      sampleIcon(el)
+    }
+    card.addEventListener('pointerenter', sample)
   },
 }
 
@@ -265,6 +310,7 @@ export function installMotion(app, router) {
   app.directive('icon-glow', vIconGlow)
   if (typeof window === 'undefined') return
   initScrollProgress()
+  initReveal()
   initCursorGlow()
   initViewTransitions(router)
 }

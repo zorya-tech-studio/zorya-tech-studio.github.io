@@ -1383,9 +1383,13 @@ for (const slug of termsSlugs()) {
 const router = createRouter({
   history: createWebHistory(),
   routes,
-  scrollBehavior(to) {
+  scrollBehavior(to, from, savedPosition) {
+    // Back / forward returns to the card the visitor left from.
+    if (savedPosition) return { ...savedPosition, behavior: 'instant' }
+    // Switching the language keeps the place on the page.
+    if (to.matched[0] === from.matched[0] && to.params.locale !== from.params.locale) return false
     if (to.hash) return { el: to.hash, behavior: 'smooth' }
-    return { top: 0 }
+    return { top: 0, behavior: 'instant' }
   },
 })
 

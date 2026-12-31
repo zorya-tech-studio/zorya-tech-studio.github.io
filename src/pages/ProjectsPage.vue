@@ -14,6 +14,9 @@ const homeUrl = computed(() => `/${locale.value}`)
 
 const activeFilter = ref('all')
 
+// Icons that can be above the fold load right away, the rest when they come near the viewport.
+const EAGER_ICONS = 8
+
 // Build the filter list dynamically from the categories actually present,
 // keeping a stable display order. 'all' always comes first.
 const CATEGORY_ORDER = [
@@ -70,11 +73,11 @@ const filteredApps = computed(() =>
         </button>
       </div>
 
-      <TransitionGroup v-if="apps.length > 0" tag="div" name="card" class="card-grid">
+      <div v-if="apps.length > 0" class="card-grid">
         <div
           v-for="(app, i) in filteredApps"
           :key="app.slug"
-          v-reveal="Math.min(i, 8)"
+          v-reveal
           v-tilt
           class="app-card project-card app-card--clickable"
           @click="router.push(app.privacyRoute(locale))"
@@ -87,7 +90,7 @@ const filteredApps = computed(() =>
               class="app-card__icon"
               width="52"
               height="52"
-              loading="lazy"
+              :loading="i < EAGER_ICONS ? 'eager' : 'lazy'"
               decoding="async"
             />
             <div class="app-card__meta">
@@ -101,7 +104,7 @@ const filteredApps = computed(() =>
           </div>
           <AppLegalLinks :locale="locale" :slug="app.slug" :privacy-to="app.privacyRoute(locale)" />
         </div>
-      </TransitionGroup>
+      </div>
 
       <OpenSourceSection />
     </div>
