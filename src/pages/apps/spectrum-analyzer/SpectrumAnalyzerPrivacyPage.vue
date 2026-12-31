@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('spectrumAnalyzer.name') }} — {{ t('spectrumAnalyzer.subtitle') }}</p>
-    <p class="updated-date">{{ t('spectrumAnalyzer.privacy.updated') }}: 2026-11-15</p>
+    <p class="updated-date">{{ t('spectrumAnalyzer.privacy.updated') }}: 2027-01-01</p>
     <p class="intro-text">{{ t('spectrumAnalyzer.privacy.intro') }}</p>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('spectrumAnalyzer.privacy.summary_title') }}</h2>
@@ -62,6 +62,10 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
         >
       </p>
       <p class="section-text">{{ t('spectrumAnalyzer.privacy.ads_p3') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('spectrumAnalyzer.privacy.purchase_title') }}</h2>
+      <p class="section-text">{{ t('spectrumAnalyzer.privacy.purchase_p1') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('spectrumAnalyzer.privacy.crash_title') }}</h2>
