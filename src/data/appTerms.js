@@ -60,6 +60,11 @@ const PROFILES = {
     'resin-calculator',
     'telescope-eyepiece',
     'pipefitter-iso',
+    'trombone',
+    'french-horn',
+    'oboe-bassoon',
+    'lyre-harp',
+    'essential-oils',
   ],
   construction: [
     'tile-calculator',
@@ -87,6 +92,8 @@ const PROFILES = {
     'hair-care-routine',
     'five-tibetan-rites',
     'spectrum-analyzer',
+    'essential-oils',
+    'reflexology-map',
   ],
   physical: [
     'ballet-beginners',

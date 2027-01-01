@@ -8,6 +8,131 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  trombone: [
+    {
+      list: [
+        'trombone.terms.b1',
+        'trombone.terms.b2',
+        'trombone.terms.b3',
+        'trombone.terms.b4',
+        'trombone.terms.b5',
+      ],
+    },
+  ],
+  'french-horn': [
+    {
+      list: [
+        'frenchHorn.terms.b1',
+        'frenchHorn.terms.b2',
+        'frenchHorn.terms.b3',
+        'frenchHorn.terms.b4',
+        'frenchHorn.terms.b5',
+      ],
+    },
+  ],
+  'oboe-bassoon': [
+    {
+      list: [
+        'oboeBassoon.terms.b1',
+        'oboeBassoon.terms.b2',
+        'oboeBassoon.terms.b3',
+        'oboeBassoon.terms.b4',
+        'oboeBassoon.terms.b5',
+      ],
+    },
+  ],
+  'lyre-harp': [
+    {
+      list: [
+        'lyreHarp.terms.b1',
+        'lyreHarp.terms.b2',
+        'lyreHarp.terms.b3',
+        'lyreHarp.terms.b4',
+        'lyreHarp.terms.b5',
+      ],
+    },
+  ],
+  'draw-music': [
+    {
+      list: [
+        'drawMusic.terms.b1',
+        'drawMusic.terms.b2',
+        'drawMusic.terms.b3',
+        'drawMusic.terms.b4',
+        'drawMusic.terms.b5',
+      ],
+    },
+  ],
+  'nato-phonetic-alphabet': [
+    {
+      list: [
+        'natoPhoneticAlphabet.terms.b1',
+        'natoPhoneticAlphabet.terms.b2',
+        'natoPhoneticAlphabet.terms.b3',
+        'natoPhoneticAlphabet.terms.b4',
+        'natoPhoneticAlphabet.terms.b5',
+      ],
+    },
+  ],
+  'maritime-signal-flags': [
+    {
+      list: [
+        'maritimeSignalFlags.terms.b1',
+        'maritimeSignalFlags.terms.b2',
+        'maritimeSignalFlags.terms.b3',
+        'maritimeSignalFlags.terms.b4',
+        'maritimeSignalFlags.terms.b5',
+      ],
+    },
+  ],
+  'command-line-lab': [
+    {
+      list: [
+        'commandLineLab.terms.b1',
+        'commandLineLab.terms.b2',
+        'commandLineLab.terms.b3',
+        'commandLineLab.terms.b4',
+        'commandLineLab.terms.b5',
+        'commandLineLab.terms.b6',
+      ],
+    },
+  ],
+  'essential-oils': [
+    {
+      list: [
+        'essentialOils.terms.b1',
+        'essentialOils.terms.b2',
+        'essentialOils.terms.b3',
+        'essentialOils.terms.b4',
+        'essentialOils.terms.b5',
+        'essentialOils.terms.b6',
+        'essentialOils.terms.b7',
+      ],
+    },
+  ],
+  'reflexology-map': [
+    {
+      list: [
+        'reflexologyMap.terms.b1',
+        'reflexologyMap.terms.b2',
+        'reflexologyMap.terms.b3',
+        'reflexologyMap.terms.b4',
+        'reflexologyMap.terms.b5',
+        'reflexologyMap.terms.b6',
+      ],
+    },
+  ],
+  'bird-card-game': [
+    {
+      list: [
+        'birdCardGame.terms.b1',
+        'birdCardGame.terms.b2',
+        'birdCardGame.terms.b3',
+        'birdCardGame.terms.b4',
+        'birdCardGame.terms.b5',
+      ],
+    },
+  ],
   'telescope-eyepiece': [
     {
       list: [

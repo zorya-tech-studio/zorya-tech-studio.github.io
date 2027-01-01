@@ -154,6 +154,118 @@ const routes = [
     redirect: () => `/${i18n.global.locale.value}/pipefitter-iso/privacy-policy`,
   },
   {
+    path: '/:locale/trombone/privacy-policy',
+    name: 'trombone-privacy',
+    component: () => import('./pages/apps/trombone/TrombonePrivacyPage.vue'),
+    meta: { titleKey: 'trombone.privacy.title', app: 'trombone' },
+  },
+  {
+    path: '/trombone/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/trombone/privacy-policy`,
+  },
+  {
+    path: '/:locale/french-horn/privacy-policy',
+    name: 'french-horn-privacy',
+    component: () => import('./pages/apps/french-horn/FrenchHornPrivacyPage.vue'),
+    meta: { titleKey: 'frenchHorn.privacy.title', app: 'french-horn' },
+  },
+  {
+    path: '/french-horn/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/french-horn/privacy-policy`,
+  },
+  {
+    path: '/:locale/oboe-bassoon/privacy-policy',
+    name: 'oboe-bassoon-privacy',
+    component: () => import('./pages/apps/oboe-bassoon/OboeBassoonPrivacyPage.vue'),
+    meta: { titleKey: 'oboeBassoon.privacy.title', app: 'oboe-bassoon' },
+  },
+  {
+    path: '/oboe-bassoon/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/oboe-bassoon/privacy-policy`,
+  },
+  {
+    path: '/:locale/lyre-harp/privacy-policy',
+    name: 'lyre-harp-privacy',
+    component: () => import('./pages/apps/lyre-harp/LyreHarpPrivacyPage.vue'),
+    meta: { titleKey: 'lyreHarp.privacy.title', app: 'lyre-harp' },
+  },
+  {
+    path: '/lyre-harp/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/lyre-harp/privacy-policy`,
+  },
+  {
+    path: '/:locale/draw-music/privacy-policy',
+    name: 'draw-music-privacy',
+    component: () => import('./pages/apps/draw-music/DrawMusicPrivacyPage.vue'),
+    meta: { titleKey: 'drawMusic.privacy.title', app: 'draw-music' },
+  },
+  {
+    path: '/draw-music/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/draw-music/privacy-policy`,
+  },
+  {
+    path: '/:locale/nato-phonetic-alphabet/privacy-policy',
+    name: 'nato-phonetic-alphabet-privacy',
+    component: () =>
+      import('./pages/apps/nato-phonetic-alphabet/NatoPhoneticAlphabetPrivacyPage.vue'),
+    meta: { titleKey: 'natoPhoneticAlphabet.privacy.title', app: 'nato-phonetic-alphabet' },
+  },
+  {
+    path: '/nato-phonetic-alphabet/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/nato-phonetic-alphabet/privacy-policy`,
+  },
+  {
+    path: '/:locale/maritime-signal-flags/privacy-policy',
+    name: 'maritime-signal-flags-privacy',
+    component: () =>
+      import('./pages/apps/maritime-signal-flags/MaritimeSignalFlagsPrivacyPage.vue'),
+    meta: { titleKey: 'maritimeSignalFlags.privacy.title', app: 'maritime-signal-flags' },
+  },
+  {
+    path: '/maritime-signal-flags/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/maritime-signal-flags/privacy-policy`,
+  },
+  {
+    path: '/:locale/command-line-lab/privacy-policy',
+    name: 'command-line-lab-privacy',
+    component: () => import('./pages/apps/command-line-lab/CommandLineLabPrivacyPage.vue'),
+    meta: { titleKey: 'commandLineLab.privacy.title', app: 'command-line-lab' },
+  },
+  {
+    path: '/command-line-lab/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/command-line-lab/privacy-policy`,
+  },
+  {
+    path: '/:locale/essential-oils/privacy-policy',
+    name: 'essential-oils-privacy',
+    component: () => import('./pages/apps/essential-oils/EssentialOilsPrivacyPage.vue'),
+    meta: { titleKey: 'essentialOils.privacy.title', app: 'essential-oils' },
+  },
+  {
+    path: '/essential-oils/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/essential-oils/privacy-policy`,
+  },
+  {
+    path: '/:locale/reflexology-map/privacy-policy',
+    name: 'reflexology-map-privacy',
+    component: () => import('./pages/apps/reflexology-map/ReflexologyMapPrivacyPage.vue'),
+    meta: { titleKey: 'reflexologyMap.privacy.title', app: 'reflexology-map' },
+  },
+  {
+    path: '/reflexology-map/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/reflexology-map/privacy-policy`,
+  },
+  {
+    path: '/:locale/bird-card-game/privacy-policy',
+    name: 'bird-card-game-privacy',
+    component: () => import('./pages/apps/bird-card-game/BirdCardGamePrivacyPage.vue'),
+    meta: { titleKey: 'birdCardGame.privacy.title', app: 'bird-card-game' },
+  },
+  {
+    path: '/bird-card-game/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/bird-card-game/privacy-policy`,
+  },
+  {
     path: '/:locale/learn-sql-queries/privacy-policy',
     name: 'learn-sql-queries-privacy',
     component: () => import('./pages/apps/learn-sql-queries/LearnSqlQueriesPrivacyPage.vue'),

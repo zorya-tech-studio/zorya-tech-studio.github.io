@@ -81,7 +81,7 @@ Uses `actions/deploy-pages` to deploy `dist/` to GitHub Pages.
 
 Vlad's decision of 2027-01-01: an app has exactly one of two statuses, `released` or `preparing`.
 
-- `released` (uk `Випущено`, en `Released`) — only for apps that are live on Google Play. Ember Swarm kept its earlier `released` badge on 2027-01-01 although its store page was not public yet; do not use it as a precedent.
+- `released` (uk `Випущено`, en `Released`) — only for apps that are live on Google Play.
 - `preparing` (uk `Готується`, en `In preparation`) — the app is on the site before its release, usually because Play Console needs its privacy and terms pages. On release day switch the entry to `status: 'released'` and move it to the top of the array.
 - An app in preparation has no store link and no "download", "install" or "available on Google Play" wording anywhere on the site.
 - The badge text is **not** per-app. It comes from the shared `app_status.<status>` key in `src/i18n/*.json`, rendered from `app.status` in `AppsSection.vue` and `ProjectsPage.vue`. There is no `statusKey` field; do not reintroduce one. No other wording ("Незабаром", "Coming soon", "beta", "в розробці") and no third status without Vlad's decision.
