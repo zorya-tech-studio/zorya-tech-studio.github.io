@@ -35,7 +35,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('autoObd2.name') }} — {{ t('autoObd2.subtitle') }}</p>
-    <p class="updated-date">{{ t('autoObd2.privacy.updated') }}: 2026-06-11</p>
+    <p class="updated-date">{{ t('autoObd2.privacy.updated') }}: 2027-01-01</p>
 
     <p class="intro-text">{{ t('autoObd2.privacy.intro') }}</p>
 
