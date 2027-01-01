@@ -47,10 +47,16 @@ const [ukKeys, enKeys] = LOCALES.map(keysOf)
 for (const k of enKeys) if (!ukKeys.has(k)) fail('i18n', `key only in en.json: ${k}`)
 for (const k of ukKeys) if (!enKeys.has(k)) fail('i18n', `key only in uk.json: ${k}`)
 
-// 2. App status: one wording for every app (see CLAUDE.md).
-const statusKeys = Object.keys(msgs.en.app_status || {})
-if (statusKeys.join() !== 'released')
-  fail('status', `app_status must hold only "released", has: ${statusKeys}`)
+// 2. App status: two shared wordings, never per-app text (see CLAUDE.md).
+const STATUSES = ['released', 'preparing']
+for (const l of LOCALES) {
+  const keys = Object.keys(msgs[l].app_status || {})
+  if (keys.sort().join() !== [...STATUSES].sort().join())
+    fail('status', `${l}.json app_status must hold exactly ${STATUSES.join(' + ')}, has: ${keys}`)
+  for (const s of STATUSES)
+    if (!String(msgs[l].app_status?.[s] || '').trim())
+      fail('status', `app_status.${s} is empty in ${l}.json`)
+}
 
 // 3. App registry.
 const routerSrc = readFileSync('src/router.js', 'utf8')
@@ -63,7 +69,8 @@ for (const a of apps) {
   const id = `app ${a.slug}`
   if (seen.has(a.slug)) fail(id, 'duplicate slug')
   seen.add(a.slug)
-  if (a.status !== 'released') fail(id, `status must be 'released', is '${a.status}'`)
+  if (!STATUSES.includes(a.status))
+    fail(id, `status must be one of ${STATUSES.join(', ')}, is '${a.status}'`)
   if (!categoryOrder.includes(a.category))
     fail(id, `category '${a.category}' missing from CATEGORY_ORDER`)
   for (const l of LOCALES) {

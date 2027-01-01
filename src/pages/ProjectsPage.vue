@@ -95,7 +95,9 @@ const filteredApps = computed(() =>
             />
             <div class="app-card__meta">
               <h2 class="app-card__title">{{ t(app.nameKey) }}</h2>
-              <span class="badge-released">{{ t(`app_status.${app.status}`) }}</span>
+              <span class="badge-released" :class="`is-${app.status}`">{{
+                t(`app_status.${app.status}`)
+              }}</span>
             </div>
           </div>
           <p class="app-card__desc">{{ t(app.descKey) }}</p>

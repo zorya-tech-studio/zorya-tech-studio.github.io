@@ -58,6 +58,8 @@ const PROFILES = {
     'cube-solver-3d',
     'metal-detector',
     'resin-calculator',
+    'telescope-eyepiece',
+    'pipefitter-iso',
   ],
   construction: [
     'tile-calculator',
@@ -76,6 +78,7 @@ const PROFILES = {
     'hvac-calculator',
     'metal-detector',
     'fpv-drone-builder',
+    'ladder-logic-lab',
   ],
   financial: ['financial-calculators'],
   health: [
@@ -99,6 +102,8 @@ const PROFILES = {
   ],
   vehicle: ['cdl-permit-test', 'truck-fault-codes', 'auto-obd2', 'tire-size-calculator'],
   safety: ['survival-guide'],
+  machining: ['cnc-lathe-trainer', 'pipefitter-iso'],
+  sun: ['telescope-eyepiece'],
   animals: ['chicken-egg-tracker'],
   religious: ['biblia-almeida', 'biblia-reina-valera'],
   esoteric: ['starguide'],
@@ -331,6 +336,24 @@ const en = {
       paras: [
         () =>
           'Survival, first aid and emergency information in the App is general and educational. It does not replace training, professional rescue services, medical care or the instructions of local authorities. In an emergency, first contact your local emergency number (for example 112 or 911) if you can. Practise skills in safe conditions in advance. Some techniques carry a risk of injury; you use them at your own risk.',
+      ],
+    },
+    {
+      id: 'machining',
+      when: 'machining',
+      title: 'Machine and pipe work',
+      paras: [
+        () =>
+          'Machining, cutting, grinding and welding can cause serious injury and damage. The App is a training and calculation aid. It does not know your machine, material, tools or fittings, and it does not replace a qualified person, the manufacturer’s documentation, the project drawing or the safety rules of your workplace. Verify every program, dimension and template before you cut, and use the required guards and protective equipment.',
+      ],
+    },
+    {
+      id: 'sun',
+      when: 'sun',
+      title: 'Observing safely',
+      paras: [
+        () =>
+          'Never look at the Sun through a telescope, a finder, binoculars or a camera viewfinder without a certified solar filter fixed over the front of the instrument. It can cause permanent blindness at once. Do not leave an uncapped telescope unattended in daylight, and supervise children. Take care when you observe outdoors in the dark.',
       ],
     },
     {
@@ -713,6 +736,24 @@ const uk = {
       paras: [
         () =>
           'Інформація про виживання, першу допомогу та надзвичайні ситуації в Застосунку має загальний і навчальний характер. Вона не замінює навчання, професійних рятувальних служб, медичної допомоги чи вказівок місцевої влади. У надзвичайній ситуації спершу, якщо можете, зверніться за місцевим номером екстреної допомоги (наприклад 112 або 911). Відпрацьовуйте навички заздалегідь у безпечних умовах. Деякі техніки пов’язані з ризиком травми; ви застосовуєте їх на власний ризик.',
+      ],
+    },
+    {
+      id: 'machining',
+      when: 'machining',
+      title: 'Робота на верстатах і з трубами',
+      paras: [
+        () =>
+          'Механічна обробка, різання, шліфування та зварювання можуть спричинити тяжкі травми й пошкодження. Застосунок є засобом навчання та розрахунків. Він не знає вашого верстата, матеріалу, інструментів чи фітингів і не замінює кваліфікованого фахівця, документації виробника, проєктного креслення або правил безпеки на робочому місці. Перевіряйте кожну програму, розмір і шаблон перед різанням та користуйтеся потрібними огородженнями й засобами захисту.',
+      ],
+    },
+    {
+      id: 'sun',
+      when: 'sun',
+      title: 'Безпечні спостереження',
+      paras: [
+        () =>
+          'Ніколи не дивіться на Сонце крізь телескоп, шукач, бінокль або видошукач камери без сертифікованого сонячного фільтра, закріпленого перед об’єктивом. Це може миттєво спричинити незворотну втрату зору. Не залишайте телескоп із відкритим об’єктивом без нагляду вдень і наглядайте за дітьми. Будьте обережні під час спостережень надворі в темряві.',
       ],
     },
     {

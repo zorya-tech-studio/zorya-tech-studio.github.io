@@ -5,7 +5,11 @@ import { watchFaces } from '../data/watchfaces.js'
 const { t, availableLocales } = useI18n()
 
 const stats = [
-  { key: 'stat_apps', value: apps.length + watchFaces.length, plus: true },
+  {
+    key: 'stat_apps',
+    value: apps.filter((a) => a.status === 'released').length + watchFaces.length,
+    plus: true,
+  },
   { key: 'stat_categories', value: new Set(apps.map((a) => a.category)).size },
   { key: 'stat_languages', value: availableLocales.length },
 ]

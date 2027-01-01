@@ -8,6 +8,56 @@
  * Block: { title?: key, paras?: key[], list?: key[] }
  */
 export const APP_TERMS_EXTRAS = {
+  'telescope-eyepiece': [
+    {
+      list: [
+        'telescopeEyepiece.terms.b1',
+        'telescopeEyepiece.terms.b2',
+        'telescopeEyepiece.terms.b3',
+        'telescopeEyepiece.terms.b4',
+        'telescopeEyepiece.terms.b5',
+        'telescopeEyepiece.terms.b6',
+      ],
+    },
+  ],
+  'cnc-lathe-trainer': [
+    {
+      list: [
+        'cncLatheTrainer.terms.b1',
+        'cncLatheTrainer.terms.b2',
+        'cncLatheTrainer.terms.b3',
+        'cncLatheTrainer.terms.b4',
+        'cncLatheTrainer.terms.b5',
+        'cncLatheTrainer.terms.b6',
+      ],
+    },
+  ],
+  'ladder-logic-lab': [
+    {
+      list: [
+        'ladderLogicLab.terms.b1',
+        'ladderLogicLab.terms.b2',
+        'ladderLogicLab.terms.b3',
+        'ladderLogicLab.terms.b4',
+        'ladderLogicLab.terms.b5',
+        'ladderLogicLab.terms.b6',
+        'ladderLogicLab.terms.b7',
+      ],
+    },
+  ],
+  'pipefitter-iso': [
+    {
+      list: [
+        'pipefitterIso.terms.b1',
+        'pipefitterIso.terms.b2',
+        'pipefitterIso.terms.b3',
+        'pipefitterIso.terms.b4',
+        'pipefitterIso.terms.b5',
+        'pipefitterIso.terms.b6',
+        'pipefitterIso.terms.b7',
+      ],
+    },
+  ],
   'learn-sql-queries': [
     {
       list: [

@@ -381,6 +381,16 @@ svg {
   background: var(--success);
 }
 
+/* Статус «Готується»: застосунку ще немає в Google Play */
+.badge-released.is-preparing {
+  color: var(--accent);
+  background: var(--accent-faint);
+}
+.badge-released.is-preparing::before {
+  background: var(--accent);
+  animation: none;
+}
+
 /* Тег */
 .tag {
   font-size: 12px;

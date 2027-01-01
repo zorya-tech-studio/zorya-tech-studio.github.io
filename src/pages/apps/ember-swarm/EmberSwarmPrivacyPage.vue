@@ -33,7 +33,7 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
     </div>
 
     <p class="app-label">{{ t('emberSwarm.name') }} - {{ t('emberSwarm.subtitle') }}</p>
-    <p class="updated-date">{{ t('emberSwarm.privacy.updated') }}: 2026-12-18</p>
+    <p class="updated-date">{{ t('emberSwarm.privacy.updated') }}: 2027-01-01</p>
     <p class="intro-text">{{ t('emberSwarm.privacy.intro') }}</p>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('emberSwarm.privacy.summary_title') }}</h2>
@@ -64,12 +64,20 @@ const otherLocaleLabel = computed(() => (locale.value === 'uk' ? 'EN' : 'UK'))
       <p class="section-text">{{ t('emberSwarm.privacy.ads_p3') }}</p>
     </div>
     <div class="policy-section">
+      <h2 class="section-heading">{{ t('emberSwarm.privacy.notifications_title') }}</h2>
+      <p class="section-text">{{ t('emberSwarm.privacy.notifications_p1') }}</p>
+    </div>
+    <div class="policy-section">
       <h2 class="section-heading">{{ t('emberSwarm.privacy.permissions_title') }}</h2>
       <p class="section-text">{{ t('emberSwarm.privacy.permissions_p1') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('emberSwarm.privacy.rating_title') }}</h2>
       <p class="section-text">{{ t('emberSwarm.privacy.rating_p1') }}</p>
+    </div>
+    <div class="policy-section">
+      <h2 class="section-heading">{{ t('emberSwarm.privacy.feedback_title') }}</h2>
+      <p class="section-text">{{ t('emberSwarm.privacy.feedback_p1') }}</p>
     </div>
     <div class="policy-section">
       <h2 class="section-heading">{{ t('emberSwarm.privacy.children_title') }}</h2>

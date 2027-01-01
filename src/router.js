@@ -114,6 +114,46 @@ const routes = [
     meta: { titleKey: 'irishDance3d.privacy.title', app: 'irish-dance-3d' },
   },
   {
+    path: '/:locale/telescope-eyepiece/privacy-policy',
+    name: 'telescope-eyepiece-privacy',
+    component: () => import('./pages/apps/telescope-eyepiece/TelescopeEyepiecePrivacyPage.vue'),
+    meta: { titleKey: 'telescopeEyepiece.privacy.title', app: 'telescope-eyepiece' },
+  },
+  {
+    path: '/telescope-eyepiece/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/telescope-eyepiece/privacy-policy`,
+  },
+  {
+    path: '/:locale/cnc-lathe-trainer/privacy-policy',
+    name: 'cnc-lathe-trainer-privacy',
+    component: () => import('./pages/apps/cnc-lathe-trainer/CncLatheTrainerPrivacyPage.vue'),
+    meta: { titleKey: 'cncLatheTrainer.privacy.title', app: 'cnc-lathe-trainer' },
+  },
+  {
+    path: '/cnc-lathe-trainer/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/cnc-lathe-trainer/privacy-policy`,
+  },
+  {
+    path: '/:locale/ladder-logic-lab/privacy-policy',
+    name: 'ladder-logic-lab-privacy',
+    component: () => import('./pages/apps/ladder-logic-lab/LadderLogicLabPrivacyPage.vue'),
+    meta: { titleKey: 'ladderLogicLab.privacy.title', app: 'ladder-logic-lab' },
+  },
+  {
+    path: '/ladder-logic-lab/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/ladder-logic-lab/privacy-policy`,
+  },
+  {
+    path: '/:locale/pipefitter-iso/privacy-policy',
+    name: 'pipefitter-iso-privacy',
+    component: () => import('./pages/apps/pipefitter-iso/PipefitterIsoPrivacyPage.vue'),
+    meta: { titleKey: 'pipefitterIso.privacy.title', app: 'pipefitter-iso' },
+  },
+  {
+    path: '/pipefitter-iso/privacy-policy',
+    redirect: () => `/${i18n.global.locale.value}/pipefitter-iso/privacy-policy`,
+  },
+  {
     path: '/:locale/learn-sql-queries/privacy-policy',
     name: 'learn-sql-queries-privacy',
     component: () => import('./pages/apps/learn-sql-queries/LearnSqlQueriesPrivacyPage.vue'),
