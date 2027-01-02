@@ -16,7 +16,7 @@ Set `status: 'released'` instead of `'preparing'` in `src/data/apps.js` and move
 Before that, for every app: compare its privacy page with the merged release manifest and with the SDKs in the uploaded build. If they differ, correct the page before the build is uploaded.
 
 - CNC Lathe Trainer, Pipefitter ISO, Ladder Logic Lab: the page names Firebase Crashlytics as the release plans do; check that it is really connected.
-- Telescope Eyepiece Calculator, Trombone Slide Chart & Tuner, French Horn Fingering Chart, Oboe & Bassoon Fingering Chart, Doodle Melody: Draw Music, Bird Card Game: Bid & Trump: check that the real AdMob ids and `google-services.json` are in the build.
+- Trombone Slide Chart & Tuner, French Horn Fingering Chart, Oboe & Bassoon Fingering Chart, Doodle Melody: Draw Music, Bird Card Game: Bid & Trump: check that the real AdMob ids and `google-services.json` are in the build.
 - Lyre Tuner: Harp Songs, Chords: Unity removed, Crashlytics connected, real AdMob ids in the build.
 - Phonetic Alphabet: Speller: the page names AdMob, the consent form and Crashlytics as the release plan does; check that all three are really built.
 - Maritime Signal Flags: the page says that the app shows no ads and names Crashlytics. If ads are added, change the page before that build is uploaded; check that Crashlytics is connected.
@@ -29,7 +29,6 @@ Before that, for every app: compare its privacy page with the merged release man
 
 | Slug                     | Files to replace                                                                                  | App repo                             |
 | ------------------------ | ------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| `telescope-eyepiece`     | `public/apps/telescope-eyepiece/icon.png`, `public/apps/telescope-eyepiece/icon-128.webp`         | `flutter-app-telescope-eyepiece`     |
 | `cnc-lathe-trainer`      | `public/apps/cnc-lathe-trainer/icon.png`, `public/apps/cnc-lathe-trainer/icon-128.webp`           | `flutter-app-cnc-lathe-trainer`      |
 | `pipefitter-iso`         | `public/apps/pipefitter-iso/icon.png`, `public/apps/pipefitter-iso/icon-128.webp`                 | `flutter-app-pipefitter-iso`         |
 | `ladder-logic-lab`       | `public/apps/ladder-logic-lab/icon.png`, `public/apps/ladder-logic-lab/icon-128.webp`             | `flutter-app-ladder-logic-lab`       |
